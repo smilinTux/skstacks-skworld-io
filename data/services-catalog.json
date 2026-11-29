@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "2956b6fe",
-    "release": "skstacks-v2.26.37"
+    "commit": "aca3556f",
+    "release": "skstacks-v2.26.38"
   },
   "categories": [
     {
@@ -338,7 +338,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Network flow visibility: Akvorado flow collector and console (Kafka + ClickHouse), optional live view",
-      "upstream": "Akvorado `2026.10.1`, Kafka `4.3.1`, ClickHouse `26.8`, Caddy `2.11.9` (tag-pinned)",
+      "upstream": "Akvorado `2026.10.1`, Kafka `4.3.2` (digest-pinned), ClickHouse `26.8`, Caddy `2.11.9` (tag-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/sknet",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sknet"
@@ -438,7 +438,7 @@
       "tier": "optional",
       "category": "identity",
       "purpose": "MeshCentral on the swarm: remote access and device management",
-      "upstream": "ghcr.io/ylianst/meshcentral:1.3.1",
+      "upstream": "ghcr.io/ylianst/meshcentral:1.3.2",
       "in_catalog_doc": false,
       "path": "v1/ansible/optional/skrac",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skrac"
