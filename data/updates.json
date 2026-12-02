@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "release": {
     "tag": "skstacks-v2.26.38",
     "date": "2026-11-29",
@@ -97,6 +97,36 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "8983d98f",
+      "date": "2026-12-01",
+      "message": "fix(sknet): force-roll inlet, outlet and console when the Akvorado config changes (#578)",
+      "url": "https://github.com/smilinTux/skstacks/commit/8983d98f210c463d7241aab02b88d001a9718a14"
+    },
+    {
+      "sha": "b47356c6",
+      "date": "2026-12-01",
+      "message": "feat(skmesh): HA estate links, two self-healing bridges between meshes (#580)",
+      "url": "https://github.com/smilinTux/skstacks/commit/b47356c6c0153b7fcf0e2a13f5b4ecacc649e5a7"
+    },
+    {
+      "sha": "2047c6b5",
+      "date": "2026-12-01",
+      "message": "ci(framework-tests): shard the ansible suite and add a required-ready gate job (#579)",
+      "url": "https://github.com/smilinTux/skstacks/commit/2047c6b5a035756f833f7ef5a142921ad716e109"
+    },
+    {
+      "sha": "7ba1b2dd",
+      "date": "2026-12-01",
+      "message": "feat(skhub): self-heal a Talk HPB stuck with empty Nextcloud capabilities (#577)",
+      "url": "https://github.com/smilinTux/skstacks/commit/7ba1b2ddbc5a7c0c28d4f08bcbf80b96e9bdbdc4"
+    },
+    {
+      "sha": "8d7a93fa",
+      "date": "2026-11-30",
+      "message": "fix(skstream): pin cli_debrid to a clyde commit, not a release tag (#576)",
+      "url": "https://github.com/smilinTux/skstacks/commit/8d7a93fa0df089985fa0d869a09a8c625f40e378"
+    },
+    {
       "sha": "c5539105",
       "date": "2026-11-29",
       "message": "chore(skpatch): patched images from run 46284117063 (#575)",
@@ -113,36 +143,6 @@
       "date": "2026-11-29",
       "message": "revert(sksec): take the CrowdSec Traefik plugin (#569) out of v2.26.38 (#573)",
       "url": "https://github.com/smilinTux/skstacks/commit/8a184d6ca7d08dfeea14c5a6f9085db3cc54bf7c"
-    },
-    {
-      "sha": "1ac0cffc",
-      "date": "2026-11-28",
-      "message": "feat(skseek,skorch): own patched images for Perplexica and the Postgres dump sidecar (#572)",
-      "url": "https://github.com/smilinTux/skstacks/commit/1ac0cffce264ecbc77db5e3c93541495a0457ec9"
-    },
-    {
-      "sha": "8d6b548e",
-      "date": "2026-11-28",
-      "message": "chore(skpatch): patched images from run 46141859302 (#570)",
-      "url": "https://github.com/smilinTux/skstacks/commit/8d6b548eb15841ef98a480207143acfee504df65"
-    },
-    {
-      "sha": "8daeef34",
-      "date": "2026-11-28",
-      "message": "feat(sksec): CrowdSec bouncer as a vendored Traefik local plugin (replaces the 2022 forwardAuth container) (#569)",
-      "url": "https://github.com/smilinTux/skstacks/commit/8daeef34884a1304f308258f41fafc3f01c82475"
-    },
-    {
-      "sha": "e808e090",
-      "date": "2026-11-28",
-      "message": "fix(skpatch): no docker call from the image swap unless an image matches (#571)",
-      "url": "https://github.com/smilinTux/skstacks/commit/e808e090ac53868b7161935a9c74f8de47f62549"
-    },
-    {
-      "sha": "3699d00f",
-      "date": "2026-11-28",
-      "message": "fix(cve): skrac MeshCentral 1.3.2, sknet Kafka 4.3.2, renovate coverage for missed image pins (#568)",
-      "url": "https://github.com/smilinTux/skstacks/commit/3699d00ffc0d73381c9a55482b6d49d0b0606fa3"
     }
   ]
 }
