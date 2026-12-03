@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "release": {
     "tag": "skstacks-v2.26.38",
     "date": "2026-11-29",
@@ -97,6 +97,18 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "22304c8c",
+      "date": "2026-12-02",
+      "message": "feat(skhub): DB tuning knobs, READ-COMMITTED, nightly rescan of large external mounts (#582)",
+      "url": "https://github.com/smilinTux/skstacks/commit/22304c8c0733241c13acb90bc28df9676f422003"
+    },
+    {
+      "sha": "9a914261",
+      "date": "2026-12-02",
+      "message": "chore(skpatch): patched images from run 46812951557 (#581)",
+      "url": "https://github.com/smilinTux/skstacks/commit/9a914261a18c6395adc2febe36c44c2f92b7bc67"
+    },
+    {
       "sha": "8983d98f",
       "date": "2026-12-01",
       "message": "fix(sknet): force-roll inlet, outlet and console when the Akvorado config changes (#578)",
@@ -131,18 +143,6 @@
       "date": "2026-11-29",
       "message": "chore(skpatch): patched images from run 46284117063 (#575)",
       "url": "https://github.com/smilinTux/skstacks/commit/c5539105d8eecd4a9ab0cc8680c79c07aa7f04ae"
-    },
-    {
-      "sha": "aca3556f",
-      "date": "2026-11-29",
-      "message": "docs(release): skstacks-v2.26.38 release heading (#574)",
-      "url": "https://github.com/smilinTux/skstacks/commit/aca3556f42d4df036e6be095df225262a2aab69e"
-    },
-    {
-      "sha": "8a184d6c",
-      "date": "2026-11-29",
-      "message": "revert(sksec): take the CrowdSec Traefik plugin (#569) out of v2.26.38 (#573)",
-      "url": "https://github.com/smilinTux/skstacks/commit/8a184d6ca7d08dfeea14c5a6f9085db3cc54bf7c"
     }
   ]
 }
