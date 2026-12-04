@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-04",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "22304c8c",
-    "release": "skstacks-v2.26.38"
+    "commit": "ee32a92a",
+    "release": "skstacks-v2.26.39"
   },
   "categories": [
     {
@@ -88,7 +88,7 @@
       "tier": "core",
       "category": "edge",
       "purpose": "CrowdSec agent + Traefik bouncer",
-      "upstream": "crowdsec `v1.6.11` + bouncer `0.5.0`",
+      "upstream": "crowdsec `v1.6.11` + Traefik plugin `v1.8.2` (vendored; old bouncer `0.5.0` only in `forwardauth` mode)",
       "in_catalog_doc": true,
       "path": "v1/ansible/core/sksec",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/sksec"
@@ -112,6 +112,16 @@
       "in_catalog_doc": false,
       "path": "v1/ansible/optional/skai",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skai"
+    },
+    {
+      "name": "skapp",
+      "tier": "optional",
+      "category": "other",
+      "purpose": "Bring your own app",
+      "upstream": "",
+      "in_catalog_doc": false,
+      "path": "v1/ansible/optional/skapp",
+      "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skapp"
     },
     {
       "name": "skbackup",
@@ -182,6 +192,16 @@
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skdesk",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdesk"
+    },
+    {
+      "name": "skdoor",
+      "tier": "optional",
+      "category": "other",
+      "purpose": "The Cloudflare side of an estate's door",
+      "upstream": "cloudflare/cloudflared:2026.11.2",
+      "in_catalog_doc": false,
+      "path": "v1/ansible/optional/skdoor",
+      "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdoor"
     },
     {
       "name": "skembed",
@@ -282,6 +302,16 @@
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skhome",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhome"
+    },
+    {
+      "name": "skhostfw",
+      "tier": "optional",
+      "category": "other",
+      "purpose": "A host firewall in its own nftables table, `table inet skhostfw`. It is a node-local baseline",
+      "upstream": "",
+      "in_catalog_doc": false,
+      "path": "v1/ansible/optional/skhostfw",
+      "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhostfw"
     },
     {
       "name": "skhub",
@@ -512,6 +542,16 @@
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/sksync",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksync"
+    },
+    {
+      "name": "sktailnet",
+      "tier": "optional",
+      "category": "other",
+      "purpose": "Tailscale on the host: the package from the vendor's apt repository",
+      "upstream": "",
+      "in_catalog_doc": false,
+      "path": "v1/ansible/optional/sktailnet",
+      "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sktailnet"
     },
     {
       "name": "skvector",

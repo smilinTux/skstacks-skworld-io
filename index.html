@@ -66,9 +66,9 @@
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch between light and dark theme">theme</button>
       </nav>
     </div>
-    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.38<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
+    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.39<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
     <h1>Your services, on metal you own.</h1>
-    <p class="sub"><strong>SKStacks</strong> is the public framework production SKWorld clusters run on: <!-- gen:inline:v1_total -->49<!-- /gen:inline:v1_total --> self-hosted services for Docker Swarm, each one a pinned open-source upstream. Your private instance pins a release tag, keeps the secrets, and deploys only what you pick.</p>
+    <p class="sub"><strong>SKStacks</strong> is the public framework production SKWorld clusters run on: <!-- gen:inline:v1_total -->53<!-- /gen:inline:v1_total --> self-hosted services for Docker Swarm, each one a pinned open-source upstream. Your private instance pins a release tag, keeps the secrets, and deploys only what you pick.</p>
     <div class="cta">
       <a class="btn primary" href="#services">Browse the services</a>
       <a class="btn ghost" href="docs.html">Read the docs</a>
@@ -100,13 +100,13 @@
     <div class="spot-eyebrow">Generated from the framework repo</div>
     <div class="stat-grid">
 <!-- gen:stats -->
-<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.38</span><span class="stat-sub">2026-11-29</span></div>
-<div class="stat-tile"><span class="stat-label">v1 services</span><span class="stat-value">49</span><span class="stat-sub">4 core, 45 optional</span></div>
+<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.39</span><span class="stat-sub">2026-12-03</span></div>
+<div class="stat-tile"><span class="stat-label">v1 services</span><span class="stat-value">53</span><span class="stat-sub">4 core, 49 optional</span></div>
 <div class="stat-tile"><span class="stat-label">Categories</span><span class="stat-value">9</span><span class="stat-sub">grouped below</span></div>
 <div class="stat-tile"><span class="stat-label">v2 descriptors</span><span class="stat-value">28</span><span class="stat-sub">in development</span></div>
 <!-- /gen:stats -->
     </div>
-    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->22304c8c<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-02<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
+    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->ee32a92a<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-04<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
   </section>
 
   <section class="sec" id="services">
@@ -131,7 +131,7 @@
     <a class="pcard k" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/skfence"><span class="pname">skfence <span class="tier">core</span></span><span class="pblurb">Single-node Traefik edge (reverse proxy/TLS)</span><span class="phost">Traefik <code>v3.7.19</code></span></a>
     <a class="pcard k" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/skfenceha"><span class="pname">skfenceha <span class="tier">core</span></span><span class="pblurb">HA multi-manager Traefik edge</span><span class="phost">Traefik <code>v3.7.19</code></span></a>
     <a class="pcard k" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/skha"><span class="pname">skha <span class="tier">core</span></span><span class="pblurb">Keepalived VRRP floating VIP</span><span class="phost">keepalived (apt, unpinned)</span></a>
-    <a class="pcard k" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/sksec"><span class="pname">sksec <span class="tier">core</span></span><span class="pblurb">CrowdSec agent + Traefik bouncer</span><span class="phost">crowdsec <code>v1.6.11</code> + bouncer <code>0.5.0</code></span></a>
+    <a class="pcard k" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/sksec"><span class="pname">sksec <span class="tier">core</span></span><span class="pblurb">CrowdSec agent + Traefik bouncer</span><span class="phost">crowdsec <code>v1.6.11</code> + Traefik plugin <code>v1.8.2</code> (vendored; old bouncer <code>0.5.0</code> only in <code>forwardauth</code> mode)</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skaegis"><span class="pname">skaegis <span class="tier">optional</span></span><span class="pblurb">Continuous CVE detection: the Detect step of the suite (Defend sksec, Detect skaegis, Remediate skpatch)</span><span class="phost">Wazuh <code>4.14.10</code> indexer + manager + dashboard (upstream, digest-pinned)</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skbom"><span class="pname">skbom <span class="tier">optional</span></span><span class="pblurb">OWASP Dependency-Track (SBOM store + CVE matching), the image-patching half of the skpatch program</span><span class="phost">Dependency-Track <code>4.14.7</code> apiserver + frontend, Postgres <code>17.7</code> (all digest-pinned)</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpatch-hosts"><span class="pname">skpatch-hosts <span class="tier">optional</span></span><span class="pblurb">Linux update/patch dashboard (SSH, holds a key per estate); host half of the skpatch program</span><span class="phost">linux-update-dashboard <code>2026.11.6</code> (upstream, digest-pinned)</span></a>
@@ -219,12 +219,16 @@
   </div>
 </div>
 <div class="cat" id="cat-other">
-  <div class="cat-head"><h3>Other</h3><span class="cat-count">3</span></div>
+  <div class="cat-head"><h3>Other</h3><span class="cat-count">7</span></div>
   <p class="cat-blurb">Services not yet sorted into a category.</p>
   <div class="pgrid">
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skai"><span class="pname">skai <span class="tier">optional</span></span><span class="pblurb">SKAI is the estate&#x27;s answer engine: fast chat with any model behind an OpenAI-compatible gateway</span><span class="phost">ghcr.io/open-webui/open-webui:v0.13.4, pgvector/pgvector:0.8.7-pg17-bookworm, ghcr.io/speaches-ai/speaches:0.8.3-cpu</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skapp"><span class="pname">skapp <span class="tier">optional</span></span><span class="pblurb">Bring your own app</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skcorpus"><span class="pname">skcorpus <span class="tier">optional</span></span><span class="pblurb">Small, read-only OpenAPI tool server (FastAPI) that lets the skai answer engine search our own knowledge corpora</span><span class="phost">smilintux/skpayment-runtime:py3.11-20261123</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdoor"><span class="pname">skdoor <span class="tier">optional</span></span><span class="pblurb">The Cloudflare side of an estate&#x27;s door</span><span class="phost">cloudflare/cloudflared:2026.11.2</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skembed"><span class="pname">skembed <span class="tier">optional</span></span><span class="pblurb">SKEmbed serves one text embedding model on CPU as a swarm service with an OpenAI-compatible <code>POST /v1/embeddings</code>. It exists so that query embeddings for retrieval (skcorpus) and for uploaded documents (skai) do not need a GPU, and so that the model that built a vector collection is the same one that embeds the queries against it</span><span class="phost">ghcr.io/huggingface/text-embeddings-inference:cpu-1.9.4</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhostfw"><span class="pname">skhostfw <span class="tier">optional</span></span><span class="pblurb">A host firewall in its own nftables table, <code>table inet skhostfw</code>. It is a node-local baseline</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sktailnet"><span class="pname">sktailnet <span class="tier">optional</span></span><span class="pblurb">Tailscale on the host: the package from the vendor&#x27;s apt repository</span></a>
   </div>
 </div>
 <!-- /gen:catalog -->
@@ -266,17 +270,13 @@
     <p>Instances pin tags, not branches. Each <code>skstacks-v2.X.Y</code> tag points at the exact commit that was tested, and its CHANGELOG section says what an instance has to do, if anything, before it rolls.</p>
     <div class="panel">
 <!-- gen:release -->
-<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.38"><code>skstacks-v2.26.38</code></a> <span class="rel-date">2026-11-29</span></p>
+<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39"><code>skstacks-v2.26.39</code></a> <span class="rel-date">2026-12-03</span></p>
 <ul class="plist">
-  <li>skrac: MeshCentral 1.3.1 to 1.3.2 (security fixes)</li>
-  <li>sknet: Kafka 4.3.1 to 4.3.2, now digest-pinned</li>
-  <li>Renovate now sees pins it was missing</li>
-  <li>skpatch: images with fixable OS-package CVEs deploy patched (Copacetic)</li>
-  <li>skseek and skorch: our own patched images (upstream images are stale and carry fixable CVEs)</li>
-  <li>skbom: the OSV step can log in to Dependency-Track</li>
-  <li>skpatch image scan: one shared Trivy DB for every estate (was a 3.3 GB copy each)</li>
+  <li>sksec: the CrowdSec bouncer runs inside Traefik (vendored local plugin), the old container is a fallback</li>
+  <li>skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts</li>
+  <li>sknet: a changed Akvorado config now reaches inlet, outlet and console</li>
 </ul>
-<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.37">v2.26.37</a> (2026-11-28) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.36">v2.26.36</a> (2026-11-27) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.35">v2.26.35</a> (2026-11-27) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.34">v2.26.34</a> (2026-11-26) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.33">v2.26.33</a> (2026-11-23)</p>
+<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.38">v2.26.38</a> (2026-11-29) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.37">v2.26.37</a> (2026-11-28) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.36">v2.26.36</a> (2026-11-27) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.35">v2.26.35</a> (2026-11-27) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.34">v2.26.34</a> (2026-11-26)</p>
 <!-- /gen:release -->
       <p class="meta" style="margin-top:.6rem"><a href="https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md">Full CHANGELOG</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/testing.md">How a release is tested</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/dependency-updates.md">Dependency updates</a></p>
     </div>

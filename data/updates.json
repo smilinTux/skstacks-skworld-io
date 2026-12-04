@@ -1,20 +1,26 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-04",
   "release": {
-    "tag": "skstacks-v2.26.38",
-    "date": "2026-11-29",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.38",
+    "tag": "skstacks-v2.26.39",
+    "date": "2026-12-03",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39",
     "highlights": [
-      "skrac: MeshCentral 1.3.1 to 1.3.2 (security fixes)",
-      "sknet: Kafka 4.3.1 to 4.3.2, now digest-pinned",
-      "Renovate now sees pins it was missing",
-      "skpatch: images with fixable OS-package CVEs deploy patched (Copacetic)",
-      "skseek and skorch: our own patched images (upstream images are stale and carry fixable CVEs)",
-      "skbom: the OSV step can log in to Dependency-Track",
-      "skpatch image scan: one shared Trivy DB for every estate (was a 3.3 GB copy each)"
+      "sksec: the CrowdSec bouncer runs inside Traefik (vendored local plugin), the old container is a fallback",
+      "skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts",
+      "sknet: a changed Akvorado config now reaches inlet, outlet and console"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.39",
+      "date": "2026-12-03",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39",
+      "highlights": [
+        "sksec: the CrowdSec bouncer runs inside Traefik (vendored local plugin), the old container is a fallback",
+        "skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts",
+        "sknet: a changed Akvorado config now reaches inlet, outlet and console"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.38",
       "date": "2026-11-29",
@@ -77,72 +83,57 @@
         "skfenceha: NFS client source ports stay off host-mode 993 (#540)",
         "sknet: exporters work with softflowd 1.0.0 (Ubuntu 22.04)"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.33",
-      "date": "2026-11-23",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.33",
-      "highlights": [
-        "sknet: network flow visibility (Akvorado), new optional role",
-        "skha: node labels follow the VIP (`skha.vip_node_labels`)",
-        "skmail: mail through Traefik with PROXY protocol v2 (`skmail.VIA_TRAEFIK`)",
-        "skgit: `ENABLE_INTERNAL_SIGNIN` knob (SSO-only web sign-in)",
-        "skpods: skpods.id branding (`THEME`)",
-        "templates: skpods-only instance config",
-        "skpods: new optional service for Solid pod hosting",
-        "skpayment: idna 3.15 (security)"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
-      "sha": "22304c8c",
-      "date": "2026-12-02",
-      "message": "feat(skhub): DB tuning knobs, READ-COMMITTED, nightly rescan of large external mounts (#582)",
-      "url": "https://github.com/smilinTux/skstacks/commit/22304c8c0733241c13acb90bc28df9676f422003"
+      "sha": "ee32a92a",
+      "date": "2026-12-04",
+      "message": "feat(sk-estate): up, the ordered build with per-step verification and resume (#613)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ee32a92afe4a7ac04b3682ecfa91046fe7546d82"
     },
     {
-      "sha": "9a914261",
-      "date": "2026-12-02",
-      "message": "chore(skpatch): patched images from run 46812951557 (#581)",
-      "url": "https://github.com/smilinTux/skstacks/commit/9a914261a18c6395adc2febe36c44c2f92b7bc67"
+      "sha": "346db8bd",
+      "date": "2026-12-04",
+      "message": "feat(skapp): bring your own app (optional role, app file validator) (#612)",
+      "url": "https://github.com/smilinTux/skstacks/commit/346db8bd439ca66850b59fd6bdc1abbf9475f1db"
     },
     {
-      "sha": "8983d98f",
-      "date": "2026-12-01",
-      "message": "fix(sknet): force-roll inlet, outlet and console when the Akvorado config changes (#578)",
-      "url": "https://github.com/smilinTux/skstacks/commit/8983d98f210c463d7241aab02b88d001a9718a14"
+      "sha": "1d319733",
+      "date": "2026-12-04",
+      "message": "feat(skhostfw): optional host firewall in its own nftables table (#598)",
+      "url": "https://github.com/smilinTux/skstacks/commit/1d3197338a08abc22198ad9390a5834dcf6f971a"
     },
     {
-      "sha": "b47356c6",
-      "date": "2026-12-01",
-      "message": "feat(skmesh): HA estate links, two self-healing bridges between meshes (#580)",
-      "url": "https://github.com/smilinTux/skstacks/commit/b47356c6c0153b7fcf0e2a13f5b4ecacc649e5a7"
+      "sha": "a78cc17e",
+      "date": "2026-12-04",
+      "message": "chore: drop one instance's ops scripts and reword estate-specific comments (#611)",
+      "url": "https://github.com/smilinTux/skstacks/commit/a78cc17e917aec1c1c49b577a4a2496bad08f133"
     },
     {
-      "sha": "2047c6b5",
-      "date": "2026-12-01",
-      "message": "ci(framework-tests): shard the ansible suite and add a required-ready gate job (#579)",
-      "url": "https://github.com/smilinTux/skstacks/commit/2047c6b5a035756f833f7ef5a142921ad716e109"
+      "sha": "48db6f5a",
+      "date": "2026-12-04",
+      "message": "fix(traefik,sksec,skmesh): header-alias spoofing guard, CrowdSec 1.8.2, NetBird proxy trust (#608)",
+      "url": "https://github.com/smilinTux/skstacks/commit/48db6f5aa5db911a486e5c1fcc90e5d99faf760d"
     },
     {
-      "sha": "7ba1b2dd",
-      "date": "2026-12-01",
-      "message": "feat(skhub): self-heal a Talk HPB stuck with empty Nextcloud capabilities (#577)",
-      "url": "https://github.com/smilinTux/skstacks/commit/7ba1b2ddbc5a7c0c28d4f08bcbf80b96e9bdbdc4"
+      "sha": "9ad598be",
+      "date": "2026-12-04",
+      "message": "fix(skfence): dashboard without a password hash defaults to the LAN allow list (#609)",
+      "url": "https://github.com/smilinTux/skstacks/commit/9ad598beb3a666e3e1bd1c5dcf71fe718ef0f59c"
     },
     {
-      "sha": "8d7a93fa",
-      "date": "2026-11-30",
-      "message": "fix(skstream): pin cli_debrid to a clyde commit, not a release tag (#576)",
-      "url": "https://github.com/smilinTux/skstacks/commit/8d7a93fa0df089985fa0d869a09a8c625f40e378"
+      "sha": "ee4c4bf7",
+      "date": "2026-12-04",
+      "message": "feat(sk-estate): init and preflight (SE-06a) (#610)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ee4c4bf766ca8f0464003ad31b0b816183993bda"
     },
     {
-      "sha": "c5539105",
-      "date": "2026-11-29",
-      "message": "chore(skpatch): patched images from run 46284117063 (#575)",
-      "url": "https://github.com/smilinTux/skstacks/commit/c5539105d8eecd4a9ab0cc8680c79c07aa7f04ae"
+      "sha": "53043992",
+      "date": "2026-12-04",
+      "message": "feat(skdoor): Cloudflare Tunnel door (tunnel, ingress, DNS) as a new optional role (#600)",
+      "url": "https://github.com/smilinTux/skstacks/commit/53043992275b0affbb2952d587d20fb7aad21f6f"
     }
   ]
 }
