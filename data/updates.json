@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "release": {
     "tag": "skstacks-v2.26.39",
     "date": "2026-12-03",
@@ -88,52 +88,52 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
-      "sha": "ee32a92a",
-      "date": "2026-12-04",
-      "message": "feat(sk-estate): up, the ordered build with per-step verification and resume (#613)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ee32a92afe4a7ac04b3682ecfa91046fe7546d82"
+      "sha": "be661190",
+      "date": "2026-12-05",
+      "message": "fix(skfence): CrowdSec bouncer on the shared default-no-error-pages chain (#620)",
+      "url": "https://github.com/smilinTux/skstacks/commit/be661190d9aac14a30a1b6fc5d5c548022c85660"
     },
     {
-      "sha": "346db8bd",
+      "sha": "ddeae355",
       "date": "2026-12-04",
-      "message": "feat(skapp): bring your own app (optional role, app file validator) (#612)",
-      "url": "https://github.com/smilinTux/skstacks/commit/346db8bd439ca66850b59fd6bdc1abbf9475f1db"
+      "message": "fix(skai): default OIDC SSO host follows CLOUDFLARED (#623)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ddeae35571964c9a38a06649fb43a608e0a301a8"
     },
     {
-      "sha": "1d319733",
+      "sha": "f08fcf79",
       "date": "2026-12-04",
-      "message": "feat(skhostfw): optional host firewall in its own nftables table (#598)",
-      "url": "https://github.com/smilinTux/skstacks/commit/1d3197338a08abc22198ad9390a5834dcf6f971a"
+      "message": "fix(sktailnet): starter estates run Tailscale without subnet SNAT so tailnet ClientIP rules match (#622)",
+      "url": "https://github.com/smilinTux/skstacks/commit/f08fcf79e413e19b4a7302f9555fa3af51f13b80"
     },
     {
-      "sha": "a78cc17e",
+      "sha": "d82d86a1",
       "date": "2026-12-04",
-      "message": "chore: drop one instance's ops scripts and reword estate-specific comments (#611)",
-      "url": "https://github.com/smilinTux/skstacks/commit/a78cc17e917aec1c1c49b577a4a2496bad08f133"
+      "message": "docs(starter-estate): quickstart, agent runbook, catalog (#615)",
+      "url": "https://github.com/smilinTux/skstacks/commit/d82d86a1dc7f4948bec71a107b9b40ad775bb8b8"
     },
     {
-      "sha": "48db6f5a",
+      "sha": "d724c595",
       "date": "2026-12-04",
-      "message": "fix(traefik,sksec,skmesh): header-alias spoofing guard, CrowdSec 1.8.2, NetBird proxy trust (#608)",
-      "url": "https://github.com/smilinTux/skstacks/commit/48db6f5aa5db911a486e5c1fcc90e5d99faf760d"
+      "message": "fix(sk-estate): down removes starter role networks and waits for host ports (#619)",
+      "url": "https://github.com/smilinTux/skstacks/commit/d724c595f2ae40b3cfcf9a1ee949ae8e03d0c870"
     },
     {
-      "sha": "9ad598be",
+      "sha": "72cf0819",
       "date": "2026-12-04",
-      "message": "fix(skfence): dashboard without a password hash defaults to the LAN allow list (#609)",
-      "url": "https://github.com/smilinTux/skstacks/commit/9ad598beb3a666e3e1bd1c5dcf71fe718ef0f59c"
+      "message": "feat(sksec): optional CrowdSec AppSec (WAF) mode behind the Traefik plugin (#621)",
+      "url": "https://github.com/smilinTux/skstacks/commit/72cf0819234b0ae5b04a2a18b7eee2b452063447"
     },
     {
-      "sha": "ee4c4bf7",
+      "sha": "4d9252d4",
       "date": "2026-12-04",
-      "message": "feat(sk-estate): init and preflight (SE-06a) (#610)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ee4c4bf766ca8f0464003ad31b0b816183993bda"
+      "message": "chore(skpatch): patched images from run 47374253900 (#616)",
+      "url": "https://github.com/smilinTux/skstacks/commit/4d9252d4fb4c11cc90e7422af8234958afd2cdaf"
     },
     {
-      "sha": "53043992",
+      "sha": "35a245c4",
       "date": "2026-12-04",
-      "message": "feat(skdoor): Cloudflare Tunnel door (tunnel, ingress, DNS) as a new optional role (#600)",
-      "url": "https://github.com/smilinTux/skstacks/commit/53043992275b0affbb2952d587d20fb7aad21f6f"
+      "message": "fix(sk-estate): doctor scoped IPv6 listeners and bouncer liveness after a Traefik restart (#618)",
+      "url": "https://github.com/smilinTux/skstacks/commit/35a245c4e6c839f7fc56f3d8414bce26d9b60dfb"
     }
   ]
 }

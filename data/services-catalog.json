@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "ee32a92a",
+    "commit": "be661190",
     "release": "skstacks-v2.26.39"
   },
   "categories": [
@@ -117,9 +117,9 @@
       "name": "skapp",
       "tier": "optional",
       "category": "other",
-      "purpose": "Bring your own app",
-      "upstream": "",
-      "in_catalog_doc": false,
+      "purpose": "Bring your own app: a Swarm service (`container`) or a route to a host process (`host`) from one `apps/<name>.yml` file, behind skfence with a visibility (`public`, `sso`, `private`, `private-sso`); part of the Starter Estate kit",
+      "upstream": "your image, exact tag, digest recommended (the sample is `traefik/whoami v1.12.0`)",
+      "in_catalog_doc": true,
       "path": "v1/ansible/optional/skapp",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skapp"
     },
@@ -197,9 +197,9 @@
       "name": "skdoor",
       "tier": "optional",
       "category": "other",
-      "purpose": "The Cloudflare side of an estate's door",
-      "upstream": "cloudflare/cloudflared:2026.11.2",
-      "in_catalog_doc": false,
+      "purpose": "The Cloudflare door: a tunnel (created by API or from a pasted token), its ingress list, the estate's DNS records and a `cloudflared` connector on its own overlay, or DNS records only; part of the Starter Estate kit",
+      "upstream": "cloudflared `2026.11.2` (digest-pinned)",
+      "in_catalog_doc": true,
       "path": "v1/ansible/optional/skdoor",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdoor"
     },
@@ -307,9 +307,9 @@
       "name": "skhostfw",
       "tier": "optional",
       "category": "other",
-      "purpose": "A host firewall in its own nftables table, `table inet skhostfw`. It is a node-local baseline",
-      "upstream": "",
-      "in_catalog_doc": false,
+      "purpose": "Host firewall in its own nftables table: drops new connections you did not allow, closes published container ports such as 8082, never trusts the tailnet interface; part of the Starter Estate kit",
+      "upstream": "nftables (host package)",
+      "in_catalog_doc": true,
       "path": "v1/ansible/optional/skhostfw",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhostfw"
     },
@@ -547,9 +547,9 @@
       "name": "sktailnet",
       "tier": "optional",
       "category": "other",
-      "purpose": "Tailscale on the host: the package from the vendor's apt repository",
-      "upstream": "",
-      "in_catalog_doc": false,
+      "purpose": "Tailscale on the host (or against a self-hosted headscale), joined by auth key or login URL; part of the Starter Estate kit",
+      "upstream": "Tailscale `1.104.7` (vendor apt package, held)",
+      "in_catalog_doc": true,
       "path": "v1/ansible/optional/sktailnet",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sktailnet"
     },

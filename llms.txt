@@ -88,12 +88,12 @@ v1 services (53), by category:
 
 ### Other
 - skai (optional): SKAI is the estate's answer engine: fast chat with any model behind an OpenAI-compatible gateway
-- skapp (optional): Bring your own app
+- skapp (optional): Bring your own app: a Swarm service (container) or a route to a host process (host) from one apps/<name>.yml file, behind skfence with a visibility (public, sso, private, private-sso); part of the Starter Estate kit
 - skcorpus (optional): Small, read-only OpenAPI tool server (FastAPI) that lets the skai answer engine search our own knowledge corpora
-- skdoor (optional): The Cloudflare side of an estate's door
+- skdoor (optional): The Cloudflare door: a tunnel (created by API or from a pasted token), its ingress list, the estate's DNS records and a cloudflared connector on its own overlay, or DNS records only; part of the Starter Estate kit
 - skembed (optional): SKEmbed serves one text embedding model on CPU as a swarm service with an OpenAI-compatible POST /v1/embeddings. It exists so that query embeddings for retrieval (skcorpus) and for uploaded documents (skai) do not need a GPU, and so that the model that built a vector collection is the same one that embeds the queries against it
-- skhostfw (optional): A host firewall in its own nftables table, table inet skhostfw. It is a node-local baseline
-- sktailnet (optional): Tailscale on the host: the package from the vendor's apt repository
+- skhostfw (optional): Host firewall in its own nftables table: drops new connections you did not allow, closes published container ports such as 8082, never trusts the tailnet interface; part of the Starter Estate kit
+- sktailnet (optional): Tailscale on the host (or against a self-hosted headscale), joined by auth key or login URL; part of the Starter Estate kit
 
 v2 descriptors (28, in development): capauth, skca, sksec, sksso, skvault, skwaf, skbus, skchat, skcomms, skvoice, skbackup, skblock, skcache, skdata, skfile, skfiles, skflow, skmodel, skmon, skobject, skpulse, skcicd, skdns, skdweb, skfence, skinfra, skmesh, skturn
 <!-- /gen:catalog -->
