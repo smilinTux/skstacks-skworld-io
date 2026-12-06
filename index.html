@@ -66,7 +66,7 @@
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch between light and dark theme">theme</button>
       </nav>
     </div>
-    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.39<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
+    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.41<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
     <h1>Your services, on metal you own.</h1>
     <p class="sub"><strong>SKStacks</strong> is the public framework production SKWorld clusters run on: <!-- gen:inline:v1_total -->53<!-- /gen:inline:v1_total --> self-hosted services for Docker Swarm, each one a pinned open-source upstream. Your private instance pins a release tag, keeps the secrets, and deploys only what you pick.</p>
     <div class="cta">
@@ -100,13 +100,13 @@
     <div class="spot-eyebrow">Generated from the framework repo</div>
     <div class="stat-grid">
 <!-- gen:stats -->
-<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.39</span><span class="stat-sub">2026-12-03</span></div>
+<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.41</span><span class="stat-sub">2026-12-06</span></div>
 <div class="stat-tile"><span class="stat-label">v1 services</span><span class="stat-value">53</span><span class="stat-sub">4 core, 49 optional</span></div>
 <div class="stat-tile"><span class="stat-label">Categories</span><span class="stat-value">9</span><span class="stat-sub">grouped below</span></div>
 <div class="stat-tile"><span class="stat-label">v2 descriptors</span><span class="stat-value">28</span><span class="stat-sub">in development</span></div>
 <!-- /gen:stats -->
     </div>
-    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->be661190<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-05<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
+    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->077fd1e2<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-06<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
   </section>
 
   <section class="sec" id="services">
@@ -270,13 +270,14 @@
     <p>Instances pin tags, not branches. Each <code>skstacks-v2.X.Y</code> tag points at the exact commit that was tested, and its CHANGELOG section says what an instance has to do, if anything, before it rolls.</p>
     <div class="panel">
 <!-- gen:release -->
-<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39"><code>skstacks-v2.26.39</code></a> <span class="rel-date">2026-12-03</span></p>
+<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.41"><code>skstacks-v2.26.41</code></a> <span class="rel-date">2026-12-06</span></p>
 <ul class="plist">
-  <li>sksec: the CrowdSec bouncer runs inside Traefik (vendored local plugin), the old container is a fallback</li>
-  <li>skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts</li>
-  <li>sknet: a changed Akvorado config now reaches inlet, outlet and console</li>
+  <li>sksec: AppSec starts without the generic rules (default config <code>crowdsecurity/virtual-patching</code>)</li>
+  <li>skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)</li>
+  <li>skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first</li>
+  <li>skpatch: patched image refresh</li>
 </ul>
-<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.38">v2.26.38</a> (2026-11-29) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.37">v2.26.37</a> (2026-11-28) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.36">v2.26.36</a> (2026-11-27) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.35">v2.26.35</a> (2026-11-27) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.34">v2.26.34</a> (2026-11-26)</p>
+<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.40">v2.26.40</a> (2026-12-05) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39">v2.26.39</a> (2026-12-03) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.38">v2.26.38</a> (2026-11-29) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.37">v2.26.37</a> (2026-11-28) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.36">v2.26.36</a> (2026-11-27)</p>
 <!-- /gen:release -->
       <p class="meta" style="margin-top:.6rem"><a href="https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md">Full CHANGELOG</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/testing.md">How a release is tested</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/dependency-updates.md">Dependency updates</a></p>
     </div>

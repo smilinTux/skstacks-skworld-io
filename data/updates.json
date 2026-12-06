@@ -1,16 +1,43 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "release": {
-    "tag": "skstacks-v2.26.39",
-    "date": "2026-12-03",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39",
+    "tag": "skstacks-v2.26.41",
+    "date": "2026-12-06",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.41",
     "highlights": [
-      "sksec: the CrowdSec bouncer runs inside Traefik (vendored local plugin), the old container is a fallback",
-      "skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts",
-      "sknet: a changed Akvorado config now reaches inlet, outlet and console"
+      "sksec: AppSec starts without the generic rules (default config `crowdsecurity/virtual-patching`)",
+      "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
+      "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first",
+      "skpatch: patched image refresh"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.41",
+      "date": "2026-12-06",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.41",
+      "highlights": [
+        "sksec: AppSec starts without the generic rules (default config `crowdsecurity/virtual-patching`)",
+        "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
+        "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first",
+        "skpatch: patched image refresh"
+      ]
+    },
+    {
+      "tag": "skstacks-v2.26.40",
+      "date": "2026-12-05",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.40",
+      "highlights": [
+        "skai: the default SSO host follows CLOUDFLARED",
+        "sksec: optional CrowdSec AppSec (WAF) behind the Traefik plugin",
+        "sktailnet, sk-estate: starter estates run Tailscale without subnet SNAT",
+        "sk-estate: doctor scoped IPv6 listeners and bouncer liveness after a Traefik restart",
+        "sk-estate: `down` removes the starter role networks and waits for the host ports",
+        "skfence, skfenceha: the CrowdSec bouncer is on `default-no-error-pages` (security fix)",
+        "sk-estate: `up --execute` on a starter install (four fixes)",
+        "skfence: the dashboard without a password hash is LAN only (default change)"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.39",
       "date": "2026-12-03",
@@ -63,77 +90,57 @@
         "skbom: Dependency-Track enables the OSV vulnerability source",
         "Image updates (skmon)"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.35",
-      "date": "2026-11-27",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.35",
-      "highlights": [
-        "sksso: one shared branded email set for every Authentik email (#467)",
-        "Image updates (Renovate)",
-        "sknet: views per estate",
-        "skmesh: the IdP manager keeps access once a tile binds the application"
-      ]
-    },
-    {
-      "tag": "skstacks-v2.26.34",
-      "date": "2026-11-26",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.34",
-      "highlights": [
-        "skfenceha: NFS client source ports stay off host-mode 993 (#540)",
-        "sknet: exporters work with softflowd 1.0.0 (Ubuntu 22.04)"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "077fd1e2",
+      "date": "2026-12-06",
+      "message": "feat(skpods): Postgres 18 by default (hybrid X25519MLKEM768 on the DB link), behind the major guard (#630)",
+      "url": "https://github.com/smilinTux/skstacks/commit/077fd1e2e3e6956c5cf70c9bec3687c4993f7a1f"
+    },
+    {
+      "sha": "a64b5b7f",
+      "date": "2026-12-06",
+      "message": "feat(skpods,skstor): optional TLS for Postgres and the Garage S3 API (#627)",
+      "url": "https://github.com/smilinTux/skstacks/commit/a64b5b7fef935b7aa99f06ae8da3d3c30cbc4e11"
+    },
+    {
+      "sha": "b8dc8166",
+      "date": "2026-12-06",
+      "message": "feat(skhub): DEMO_FILES knob to turn off demo files for new accounts (#625)",
+      "url": "https://github.com/smilinTux/skstacks/commit/b8dc8166cb788331bd08a5eb12da0a3f68e58e97"
+    },
+    {
+      "sha": "298c73dc",
+      "date": "2026-12-06",
+      "message": "docs(changelog): skstacks-v2.26.41 heading; move the post-quantum TLS entry (#626) out of v2.26.40 (#629)",
+      "url": "https://github.com/smilinTux/skstacks/commit/298c73dc9cfa53994401e7103c1e8245cc02ba8c"
+    },
+    {
+      "sha": "47c3d0a1",
+      "date": "2026-12-06",
+      "message": "fix(sksec): AppSec defaults to crowdsecurity/virtual-patching so crowdsec starts without the generic rules (#628)",
+      "url": "https://github.com/smilinTux/skstacks/commit/47c3d0a19fbe85e7c7866c07915878a6bc6ca1b3"
+    },
+    {
+      "sha": "a06a87e7",
+      "date": "2026-12-06",
+      "message": "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first, self-report, docs (#626)",
+      "url": "https://github.com/smilinTux/skstacks/commit/a06a87e77ea4cd165d827db20146bee933ddc815"
+    },
+    {
+      "sha": "125a86bf",
+      "date": "2026-12-05",
+      "message": "chore(skpatch): patched images from run 47542308639 (#624)",
+      "url": "https://github.com/smilinTux/skstacks/commit/125a86bf2a8336a38bf50af479e48384ddd696e2"
+    },
+    {
       "sha": "be661190",
       "date": "2026-12-05",
       "message": "fix(skfence): CrowdSec bouncer on the shared default-no-error-pages chain (#620)",
       "url": "https://github.com/smilinTux/skstacks/commit/be661190d9aac14a30a1b6fc5d5c548022c85660"
-    },
-    {
-      "sha": "ddeae355",
-      "date": "2026-12-04",
-      "message": "fix(skai): default OIDC SSO host follows CLOUDFLARED (#623)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ddeae35571964c9a38a06649fb43a608e0a301a8"
-    },
-    {
-      "sha": "f08fcf79",
-      "date": "2026-12-04",
-      "message": "fix(sktailnet): starter estates run Tailscale without subnet SNAT so tailnet ClientIP rules match (#622)",
-      "url": "https://github.com/smilinTux/skstacks/commit/f08fcf79e413e19b4a7302f9555fa3af51f13b80"
-    },
-    {
-      "sha": "d82d86a1",
-      "date": "2026-12-04",
-      "message": "docs(starter-estate): quickstart, agent runbook, catalog (#615)",
-      "url": "https://github.com/smilinTux/skstacks/commit/d82d86a1dc7f4948bec71a107b9b40ad775bb8b8"
-    },
-    {
-      "sha": "d724c595",
-      "date": "2026-12-04",
-      "message": "fix(sk-estate): down removes starter role networks and waits for host ports (#619)",
-      "url": "https://github.com/smilinTux/skstacks/commit/d724c595f2ae40b3cfcf9a1ee949ae8e03d0c870"
-    },
-    {
-      "sha": "72cf0819",
-      "date": "2026-12-04",
-      "message": "feat(sksec): optional CrowdSec AppSec (WAF) mode behind the Traefik plugin (#621)",
-      "url": "https://github.com/smilinTux/skstacks/commit/72cf0819234b0ae5b04a2a18b7eee2b452063447"
-    },
-    {
-      "sha": "4d9252d4",
-      "date": "2026-12-04",
-      "message": "chore(skpatch): patched images from run 47374253900 (#616)",
-      "url": "https://github.com/smilinTux/skstacks/commit/4d9252d4fb4c11cc90e7422af8234958afd2cdaf"
-    },
-    {
-      "sha": "35a245c4",
-      "date": "2026-12-04",
-      "message": "fix(sk-estate): doctor scoped IPv6 listeners and bouncer liveness after a Traefik restart (#618)",
-      "url": "https://github.com/smilinTux/skstacks/commit/35a245c4e6c839f7fc56f3d8414bce26d9b60dfb"
     }
   ]
 }
