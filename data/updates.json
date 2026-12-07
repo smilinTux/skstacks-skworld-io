@@ -1,24 +1,47 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "release": {
-    "tag": "skstacks-v2.26.41",
-    "date": "2026-12-06",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.41",
+    "tag": "skstacks-v2.26.44",
+    "date": "2026-12-07",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44",
     "highlights": [
-      "sksec: AppSec starts without the generic rules (default config `crowdsecurity/virtual-patching`)",
-      "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
-      "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first",
-      "skpatch: patched image refresh"
+      "skpods: DB_TLS no longer stops Nextcloud from starting (`PGSSLCERTMODE=disable`)"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.44",
+      "date": "2026-12-07",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44",
+      "highlights": [
+        "skpods: DB_TLS no longer stops Nextcloud from starting (`PGSSLCERTMODE=disable`)"
+      ]
+    },
+    {
+      "tag": "skstacks-v2.26.43",
+      "date": "2026-12-07",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.43",
+      "highlights": [
+        "skflow, skbom, skai: Postgres 18 by default; the major guard reads pgvector tags and skai's layout"
+      ]
+    },
+    {
+      "tag": "skstacks-v2.26.42",
+      "date": "2026-12-06",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.42",
+      "highlights": [
+        "docs(starter-estate): Tailscale account and auth key guide, for humans and agents",
+        "skhub: optional switch to turn off demo files for new accounts",
+        "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
+        "skpods: Postgres 18 by default, behind the major guard"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.41",
       "date": "2026-12-06",
       "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.41",
       "highlights": [
         "sksec: AppSec starts without the generic rules (default config `crowdsecurity/virtual-patching`)",
-        "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
         "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first",
         "skpatch: patched image refresh"
       ]
@@ -47,100 +70,57 @@
         "skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts",
         "sknet: a changed Akvorado config now reaches inlet, outlet and console"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.38",
-      "date": "2026-11-29",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.38",
-      "highlights": [
-        "skrac: MeshCentral 1.3.1 to 1.3.2 (security fixes)",
-        "sknet: Kafka 4.3.1 to 4.3.2, now digest-pinned",
-        "Renovate now sees pins it was missing",
-        "skpatch: images with fixable OS-package CVEs deploy patched (Copacetic)",
-        "skseek and skorch: our own patched images (upstream images are stale and carry fixable CVEs)",
-        "skbom: the OSV step can log in to Dependency-Track",
-        "skpatch image scan: one shared Trivy DB for every estate (was a 3.3 GB copy each)"
-      ]
-    },
-    {
-      "tag": "skstacks-v2.26.37",
-      "date": "2026-11-28",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.37",
-      "highlights": [
-        "skvector: optional web UI host behind SSO",
-        "skpods: no trash and no version history, so a delete really deletes (also on external storage)",
-        "skstor: optional node-local Garage metadata, with snapshots on the shared tree",
-        "skembed: CPU embedding service with an OpenAI-compatible API (new role)",
-        "skcorpus: read-only corpus search tool server (new role)",
-        "skcorpus: read-only pgvector backend",
-        "skai: answer engine with web search and corpus knowledge base (new role)",
-        "sksso: optional OIDC client for skai"
-      ]
-    },
-    {
-      "tag": "skstacks-v2.26.36",
-      "date": "2026-11-27",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.36",
-      "highlights": [
-        "deploy pre-pull: a refused image the node already holds no longer blocks the deploy; skfence error-pages pinned to its build node",
-        "skpods: optional identity domain for per-user WebID hosts",
-        "Stack deploys pre-pull their images and stop before `docker stack deploy` if one cannot be pulled",
-        "Overlays: no stack joins an implicit default network; new swarms use 10.200.0.0/16",
-        "skmesh: 503, not the catch-all 403, while a backend is down; skpatch-hosts NetBird keep-up timer",
-        "skbom: Dependency-Track enables the OSV vulnerability source",
-        "Image updates (skmon)"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
-      "sha": "077fd1e2",
-      "date": "2026-12-06",
-      "message": "feat(skpods): Postgres 18 by default (hybrid X25519MLKEM768 on the DB link), behind the major guard (#630)",
-      "url": "https://github.com/smilinTux/skstacks/commit/077fd1e2e3e6956c5cf70c9bec3687c4993f7a1f"
+      "sha": "a4e652aa",
+      "date": "2026-12-07",
+      "message": "docs(changelog): skmem-pg Postgres 18 entry (#638) under Unreleased (v2.26.45) (#648)",
+      "url": "https://github.com/smilinTux/skstacks/commit/a4e652aaefb78afae51f91fa64fabeeacd2ae527"
     },
     {
-      "sha": "a64b5b7f",
-      "date": "2026-12-06",
-      "message": "feat(skpods,skstor): optional TLS for Postgres and the Garage S3 API (#627)",
-      "url": "https://github.com/smilinTux/skstacks/commit/a64b5b7fef935b7aa99f06ae8da3d3c30cbc4e11"
+      "sha": "dff84c14",
+      "date": "2026-12-07",
+      "message": "docs(changelog): restore the skstacks-v2.26.44 section (#636), reverted by #638 (#644)",
+      "url": "https://github.com/smilinTux/skstacks/commit/dff84c14f1443d4d0ad29513352e18aa8478fc9c"
     },
     {
-      "sha": "b8dc8166",
-      "date": "2026-12-06",
-      "message": "feat(skhub): DEMO_FILES knob to turn off demo files for new accounts (#625)",
-      "url": "https://github.com/smilinTux/skstacks/commit/b8dc8166cb788331bd08a5eb12da0a3f68e58e97"
+      "sha": "bfe3dfaa",
+      "date": "2026-12-07",
+      "message": "fix: restore #631 and #636 reverted by #638's squash (#639)",
+      "url": "https://github.com/smilinTux/skstacks/commit/bfe3dfaa2f1588c7cae9f2a1b6b84a5c2f58ff60"
     },
     {
-      "sha": "298c73dc",
-      "date": "2026-12-06",
-      "message": "docs(changelog): skstacks-v2.26.41 heading; move the post-quantum TLS entry (#626) out of v2.26.40 (#629)",
-      "url": "https://github.com/smilinTux/skstacks/commit/298c73dc9cfa53994401e7103c1e8245cc02ba8c"
+      "sha": "293c8ddb",
+      "date": "2026-12-07",
+      "message": "feat(skmem-pg): Postgres 18 image variant and 17 to 18 dump and restore runbook (#638)",
+      "url": "https://github.com/smilinTux/skstacks/commit/293c8ddb079c903d7ea1aeb7f1d77dadaa2fa586"
     },
     {
-      "sha": "47c3d0a1",
-      "date": "2026-12-06",
-      "message": "fix(sksec): AppSec defaults to crowdsecurity/virtual-patching so crowdsec starts without the generic rules (#628)",
-      "url": "https://github.com/smilinTux/skstacks/commit/47c3d0a19fbe85e7c7866c07915878a6bc6ca1b3"
+      "sha": "f5bb3f44",
+      "date": "2026-12-07",
+      "message": "docs(changelog): skstacks-v2.26.44 heading (#637)",
+      "url": "https://github.com/smilinTux/skstacks/commit/f5bb3f4452b6968dd5a74aaedd074628a43e447e"
     },
     {
-      "sha": "a06a87e7",
-      "date": "2026-12-06",
-      "message": "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first, self-report, docs (#626)",
-      "url": "https://github.com/smilinTux/skstacks/commit/a06a87e77ea4cd165d827db20146bee933ddc815"
+      "sha": "13a17ffb",
+      "date": "2026-12-07",
+      "message": "fix(skpods): DB_TLS clients set PGSSLCERTMODE=disable so Nextcloud starts (#636)",
+      "url": "https://github.com/smilinTux/skstacks/commit/13a17ffbd3472bb73a6c56937c1248d03b20e824"
     },
     {
-      "sha": "125a86bf",
-      "date": "2026-12-05",
-      "message": "chore(skpatch): patched images from run 47542308639 (#624)",
-      "url": "https://github.com/smilinTux/skstacks/commit/125a86bf2a8336a38bf50af479e48384ddd696e2"
+      "sha": "fdddcc5d",
+      "date": "2026-12-07",
+      "message": "docs(changelog): skstacks-v2.26.43 heading (#635)",
+      "url": "https://github.com/smilinTux/skstacks/commit/fdddcc5d7f040f8c284f5608cf9bb3ef832715b6"
     },
     {
-      "sha": "be661190",
-      "date": "2026-12-05",
-      "message": "fix(skfence): CrowdSec bouncer on the shared default-no-error-pages chain (#620)",
-      "url": "https://github.com/smilinTux/skstacks/commit/be661190d9aac14a30a1b6fc5d5c548022c85660"
+      "sha": "ba04adc9",
+      "date": "2026-12-07",
+      "message": "feat(skflow,skbom,skai): Postgres 18 by default; the major guard reads pgvector tags and skai's layout (#631)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ba04adc90b59ac0f7cea5ff15a6ee2ea626d073d"
     }
   ]
 }

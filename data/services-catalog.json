@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "077fd1e2",
-    "release": "skstacks-v2.26.41"
+    "commit": "a4e652aa",
+    "release": "skstacks-v2.26.44"
   },
   "categories": [
     {
@@ -108,7 +108,7 @@
       "tier": "optional",
       "category": "other",
       "purpose": "SKAI is the estate's answer engine: fast chat with any model behind an OpenAI-compatible gateway",
-      "upstream": "ghcr.io/open-webui/open-webui:v0.13.4, pgvector/pgvector:0.8.7-pg17-bookworm, ghcr.io/speaches-ai/speaches:0.8.3-cpu",
+      "upstream": "ghcr.io/open-webui/open-webui:v0.13.4, pgvector/pgvector:0.8.7-pg18-trixie, ghcr.io/speaches-ai/speaches:0.8.3-cpu",
       "in_catalog_doc": false,
       "path": "v1/ansible/optional/skai",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skai"
