@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "release": {
     "tag": "skstacks-v2.26.44",
     "date": "2026-12-07",
@@ -75,6 +75,18 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "58d05452",
+      "date": "2026-12-08",
+      "message": "skai: context compaction on by default and a fetched-page cap (#650)",
+      "url": "https://github.com/smilinTux/skstacks/commit/58d0545229ca94d73436ba93f3936cb2b4ed4e25"
+    },
+    {
+      "sha": "e7ca228c",
+      "date": "2026-12-08",
+      "message": "chore(skpatch): patched images from run 47917212805 (#649)",
+      "url": "https://github.com/smilinTux/skstacks/commit/e7ca228ce2025dd718caeffc0e6a08e84b89ebf1"
+    },
+    {
       "sha": "a4e652aa",
       "date": "2026-12-07",
       "message": "docs(changelog): skmem-pg Postgres 18 entry (#638) under Unreleased (v2.26.45) (#648)",
@@ -109,18 +121,6 @@
       "date": "2026-12-07",
       "message": "fix(skpods): DB_TLS clients set PGSSLCERTMODE=disable so Nextcloud starts (#636)",
       "url": "https://github.com/smilinTux/skstacks/commit/13a17ffbd3472bb73a6c56937c1248d03b20e824"
-    },
-    {
-      "sha": "fdddcc5d",
-      "date": "2026-12-07",
-      "message": "docs(changelog): skstacks-v2.26.43 heading (#635)",
-      "url": "https://github.com/smilinTux/skstacks/commit/fdddcc5d7f040f8c284f5608cf9bb3ef832715b6"
-    },
-    {
-      "sha": "ba04adc9",
-      "date": "2026-12-07",
-      "message": "feat(skflow,skbom,skai): Postgres 18 by default; the major guard reads pgvector tags and skai's layout (#631)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ba04adc90b59ac0f7cea5ff15a6ee2ea626d073d"
     }
   ]
 }
