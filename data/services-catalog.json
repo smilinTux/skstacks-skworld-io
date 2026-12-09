@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "58d05452",
-    "release": "skstacks-v2.26.44"
+    "commit": "2176ebd2",
+    "release": "skstacks-v2.26.45"
   },
   "categories": [
     {

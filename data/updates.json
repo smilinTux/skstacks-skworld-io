@@ -1,14 +1,26 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "release": {
-    "tag": "skstacks-v2.26.44",
-    "date": "2026-12-07",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44",
+    "tag": "skstacks-v2.26.45",
+    "date": "2026-12-08",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45",
     "highlights": [
-      "skpods: DB_TLS no longer stops Nextcloud from starting (`PGSSLCERTMODE=disable`)"
+      "skai: context compaction on by default, fetched pages capped",
+      "skmem-pg: Postgres 18 image variant, with a dump and restore runbook",
+      "skpatch: patched image refresh"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.45",
+      "date": "2026-12-08",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45",
+      "highlights": [
+        "skai: context compaction on by default, fetched pages capped",
+        "skmem-pg: Postgres 18 image variant, with a dump and restore runbook",
+        "skpatch: patched image refresh"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.44",
       "date": "2026-12-07",
@@ -60,67 +72,57 @@
         "sk-estate: `up --execute` on a starter install (four fixes)",
         "skfence: the dashboard without a password hash is LAN only (default change)"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.39",
-      "date": "2026-12-03",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.39",
-      "highlights": [
-        "sksec: the CrowdSec bouncer runs inside Traefik (vendored local plugin), the old container is a fallback",
-        "skhub: database tuning knobs, READ-COMMITTED, nightly rescan of large external mounts",
-        "sknet: a changed Akvorado config now reaches inlet, outlet and console"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "2176ebd2",
+      "date": "2026-12-09",
+      "message": "skfence, skfenceha: rebuild the error-pages image when its source changes (#660)",
+      "url": "https://github.com/smilinTux/skstacks/commit/2176ebd2d161588c31b13f0e14f62e118f63d497"
+    },
+    {
+      "sha": "ac0b6159",
+      "date": "2026-12-09",
+      "message": "sk-estate: configurable SSO host label (sso.label, default sso) (#653)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ac0b6159f0ab1c0e6061ced7ee526a5e1e61e0a3"
+    },
+    {
+      "sha": "57b80316",
+      "date": "2026-12-09",
+      "message": "sksso: secrets as Swarm secrets (opt-in) and a way to retire the bootstrap token (#658)",
+      "url": "https://github.com/smilinTux/skstacks/commit/57b80316cb331d77321520f41c4c44393218f69b"
+    },
+    {
+      "sha": "76975cde",
+      "date": "2026-12-09",
+      "message": "skfence: read-only Docker API for the Traefik socket proxy (#657)",
+      "url": "https://github.com/smilinTux/skstacks/commit/76975cde63b463a1f8d04bd3f3db772327bd39ee"
+    },
+    {
+      "sha": "4f16f065",
+      "date": "2026-12-08",
+      "message": "chore(skpatch): patched images from run 48144893115 (#654)",
+      "url": "https://github.com/smilinTux/skstacks/commit/4f16f0657dc9a1ae99022e1fefd407c85c6042d8"
+    },
+    {
+      "sha": "dc518a01",
+      "date": "2026-12-08",
+      "message": "docs(starter-estate): hardware requirements for the default starter stack (#652)",
+      "url": "https://github.com/smilinTux/skstacks/commit/dc518a010c28f0a59b8e14381ee12ba66a34c450"
+    },
+    {
+      "sha": "15ac0f0b",
+      "date": "2026-12-08",
+      "message": "docs(changelog): skstacks-v2.26.45 heading; patched-image entry (#649) (#651)",
+      "url": "https://github.com/smilinTux/skstacks/commit/15ac0f0bbad3e48bf40f981c8ae2f1c2dbcc97ae"
+    },
+    {
       "sha": "58d05452",
       "date": "2026-12-08",
       "message": "skai: context compaction on by default and a fetched-page cap (#650)",
       "url": "https://github.com/smilinTux/skstacks/commit/58d0545229ca94d73436ba93f3936cb2b4ed4e25"
-    },
-    {
-      "sha": "e7ca228c",
-      "date": "2026-12-08",
-      "message": "chore(skpatch): patched images from run 47917212805 (#649)",
-      "url": "https://github.com/smilinTux/skstacks/commit/e7ca228ce2025dd718caeffc0e6a08e84b89ebf1"
-    },
-    {
-      "sha": "a4e652aa",
-      "date": "2026-12-07",
-      "message": "docs(changelog): skmem-pg Postgres 18 entry (#638) under Unreleased (v2.26.45) (#648)",
-      "url": "https://github.com/smilinTux/skstacks/commit/a4e652aaefb78afae51f91fa64fabeeacd2ae527"
-    },
-    {
-      "sha": "dff84c14",
-      "date": "2026-12-07",
-      "message": "docs(changelog): restore the skstacks-v2.26.44 section (#636), reverted by #638 (#644)",
-      "url": "https://github.com/smilinTux/skstacks/commit/dff84c14f1443d4d0ad29513352e18aa8478fc9c"
-    },
-    {
-      "sha": "bfe3dfaa",
-      "date": "2026-12-07",
-      "message": "fix: restore #631 and #636 reverted by #638's squash (#639)",
-      "url": "https://github.com/smilinTux/skstacks/commit/bfe3dfaa2f1588c7cae9f2a1b6b84a5c2f58ff60"
-    },
-    {
-      "sha": "293c8ddb",
-      "date": "2026-12-07",
-      "message": "feat(skmem-pg): Postgres 18 image variant and 17 to 18 dump and restore runbook (#638)",
-      "url": "https://github.com/smilinTux/skstacks/commit/293c8ddb079c903d7ea1aeb7f1d77dadaa2fa586"
-    },
-    {
-      "sha": "f5bb3f44",
-      "date": "2026-12-07",
-      "message": "docs(changelog): skstacks-v2.26.44 heading (#637)",
-      "url": "https://github.com/smilinTux/skstacks/commit/f5bb3f4452b6968dd5a74aaedd074628a43e447e"
-    },
-    {
-      "sha": "13a17ffb",
-      "date": "2026-12-07",
-      "message": "fix(skpods): DB_TLS clients set PGSSLCERTMODE=disable so Nextcloud starts (#636)",
-      "url": "https://github.com/smilinTux/skstacks/commit/13a17ffbd3472bb73a6c56937c1248d03b20e824"
     }
   ]
 }
