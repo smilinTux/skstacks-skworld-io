@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "2176ebd2",
-    "release": "skstacks-v2.26.45"
+    "commit": "0fe87c91",
+    "release": "skstacks-v2.26.46"
   },
   "categories": [
     {
@@ -733,7 +733,7 @@
       "name": "skmon",
       "layer": "compute",
       "purpose": "Observability (metrics + logs + traces): Prometheus + Grafana + Loki + Tempo + Grafana Alloy (OTel collector).",
-      "provider": "Prometheus (metrics) + Grafana (dashboards) + Loki (logs; the strategic log store, Chef 2026-11-11) + Tempo (traces) + Grafana Alloy (OTel)",
+      "provider": "Prometheus (metrics) + Grafana (dashboards) + Loki (logs; the strategic log store, decided 2026-11-11) + Tempo (traces) + Grafana Alloy (OTel)",
       "image": null,
       "url": "https://github.com/smilinTux/skstacks/tree/main/v2/compute/skmon"
     },

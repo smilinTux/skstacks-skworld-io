@@ -1,16 +1,36 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "release": {
-    "tag": "skstacks-v2.26.45",
-    "date": "2026-12-08",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45",
+    "tag": "skstacks-v2.26.46",
+    "date": "2026-12-10",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46",
     "highlights": [
-      "skai: context compaction on by default, fetched pages capped",
-      "skmem-pg: Postgres 18 image variant, with a dump and restore runbook",
-      "skpatch: patched image refresh"
+      "Patched images refreshed (#654)",
+      "skfence, skfenceha: rebuild the error-pages image when its source changes",
+      "sksso: secrets as Swarm secrets (opt-in), and a way to retire the bootstrap token",
+      "sk-estate: a failed framework fetch fails loudly and leaves estate.yml unchanged",
+      "starter estate: hardware requirements, measured",
+      "skfence, skfenceha, skport: least-privilege Docker API proxies",
+      "sk-estate, sksso: configurable SSO host label (`sso.label`, `sksso.SSO_LABEL`, default `sso`)",
+      "skapp, skhostfw: edge-only reachability for apps (opt-in network isolation)"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.46",
+      "date": "2026-12-10",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46",
+      "highlights": [
+        "Patched images refreshed (#654)",
+        "skfence, skfenceha: rebuild the error-pages image when its source changes",
+        "sksso: secrets as Swarm secrets (opt-in), and a way to retire the bootstrap token",
+        "sk-estate: a failed framework fetch fails loudly and leaves estate.yml unchanged",
+        "starter estate: hardware requirements, measured",
+        "skfence, skfenceha, skport: least-privilege Docker API proxies",
+        "sk-estate, sksso: configurable SSO host label (`sso.label`, `sksso.SSO_LABEL`, default `sso`)",
+        "skapp, skhostfw: edge-only reachability for apps (opt-in network isolation)"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.45",
       "date": "2026-12-08",
@@ -57,72 +77,57 @@
         "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first",
         "skpatch: patched image refresh"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.40",
-      "date": "2026-12-05",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.40",
-      "highlights": [
-        "skai: the default SSO host follows CLOUDFLARED",
-        "sksec: optional CrowdSec AppSec (WAF) behind the Traefik plugin",
-        "sktailnet, sk-estate: starter estates run Tailscale without subnet SNAT",
-        "sk-estate: doctor scoped IPv6 listeners and bouncer liveness after a Traefik restart",
-        "sk-estate: `down` removes the starter role networks and waits for the host ports",
-        "skfence, skfenceha: the CrowdSec bouncer is on `default-no-error-pages` (security fix)",
-        "sk-estate: `up --execute` on a starter install (four fixes)",
-        "skfence: the dashboard without a password hash is LAN only (default change)"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
-      "sha": "2176ebd2",
+      "sha": "0fe87c91",
+      "date": "2026-12-10",
+      "message": "fix: fail loudly when no cluster name is set, never a literal default (#677)",
+      "url": "https://github.com/smilinTux/skstacks/commit/0fe87c914c5762ad997bf270dc705fb6888fea2b"
+    },
+    {
+      "sha": "84f791aa",
+      "date": "2026-12-10",
+      "message": "docs(starter): note SSO server and worker run as host uid 1000 (#673)",
+      "url": "https://github.com/smilinTux/skstacks/commit/84f791aa8acf2ff47e92205eb2bfc941f102d906"
+    },
+    {
+      "sha": "23ce6dc4",
       "date": "2026-12-09",
-      "message": "skfence, skfenceha: rebuild the error-pages image when its source changes (#660)",
-      "url": "https://github.com/smilinTux/skstacks/commit/2176ebd2d161588c31b13f0e14f62e118f63d497"
+      "message": "docs(changelog): #664 and #665 under Unreleased, not v2.26.46 (#670)",
+      "url": "https://github.com/smilinTux/skstacks/commit/23ce6dc437aab28b7487e3353074b2fa154d70d4"
     },
     {
-      "sha": "ac0b6159",
+      "sha": "ba0ea8ec",
+      "date": "2026-12-10",
+      "message": "sk-estate: doctor verifies the local SSO API with tls.ca_bundle (--cacert), never -k (#665)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ba0ea8ecd01344a7d7ce2a12fc346342f744ac6b"
+    },
+    {
+      "sha": "31b331d8",
+      "date": "2026-12-10",
+      "message": "ci: placement test hardening, HTTPException catch, hash-pinned branding-test install (#664)",
+      "url": "https://github.com/smilinTux/skstacks/commit/31b331d8e6d1f0c120500af30ce5401a38cc8796"
+    },
+    {
+      "sha": "bb535b46",
+      "date": "2026-12-10",
+      "message": "ci: run the ansible shards on ubuntu-24.04 while the 26.04 image lacks the Ubuntu archive (#666)",
+      "url": "https://github.com/smilinTux/skstacks/commit/bb535b46a2e43ebf780521a901561e684486174e"
+    },
+    {
+      "sha": "948bf502",
       "date": "2026-12-09",
-      "message": "sk-estate: configurable SSO host label (sso.label, default sso) (#653)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ac0b6159f0ab1c0e6061ced7ee526a5e1e61e0a3"
+      "message": "docs(changelog): skstacks-v2.26.46 heading; patched-image entry (#654) (#667)",
+      "url": "https://github.com/smilinTux/skstacks/commit/948bf5029e4b1f06f10ed0b0394701293fe9a601"
     },
     {
-      "sha": "57b80316",
-      "date": "2026-12-09",
-      "message": "sksso: secrets as Swarm secrets (opt-in) and a way to retire the bootstrap token (#658)",
-      "url": "https://github.com/smilinTux/skstacks/commit/57b80316cb331d77321520f41c4c44393218f69b"
-    },
-    {
-      "sha": "76975cde",
-      "date": "2026-12-09",
-      "message": "skfence: read-only Docker API for the Traefik socket proxy (#657)",
-      "url": "https://github.com/smilinTux/skstacks/commit/76975cde63b463a1f8d04bd3f3db772327bd39ee"
-    },
-    {
-      "sha": "4f16f065",
-      "date": "2026-12-08",
-      "message": "chore(skpatch): patched images from run 48144893115 (#654)",
-      "url": "https://github.com/smilinTux/skstacks/commit/4f16f0657dc9a1ae99022e1fefd407c85c6042d8"
-    },
-    {
-      "sha": "dc518a01",
-      "date": "2026-12-08",
-      "message": "docs(starter-estate): hardware requirements for the default starter stack (#652)",
-      "url": "https://github.com/smilinTux/skstacks/commit/dc518a010c28f0a59b8e14381ee12ba66a34c450"
-    },
-    {
-      "sha": "15ac0f0b",
-      "date": "2026-12-08",
-      "message": "docs(changelog): skstacks-v2.26.45 heading; patched-image entry (#649) (#651)",
-      "url": "https://github.com/smilinTux/skstacks/commit/15ac0f0bbad3e48bf40f981c8ae2f1c2dbcc97ae"
-    },
-    {
-      "sha": "58d05452",
-      "date": "2026-12-08",
-      "message": "skai: context compaction on by default and a fetched-page cap (#650)",
-      "url": "https://github.com/smilinTux/skstacks/commit/58d0545229ca94d73436ba93f3936cb2b4ed4e25"
+      "sha": "81808cf8",
+      "date": "2026-12-10",
+      "message": "sk-estate: one-label checks reject a trailing newline; small test and doc fixes (#661)",
+      "url": "https://github.com/smilinTux/skstacks/commit/81808cf8adb95caf03c3610a3a6fd88780b90fd6"
     }
   ]
 }

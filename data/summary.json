@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09",
-  "upstream_commit": "2176ebd2",
-  "release": "skstacks-v2.26.45",
-  "release_date": "2026-12-08",
+  "generated": "2026-12-10",
+  "upstream_commit": "0fe87c91",
+  "release": "skstacks-v2.26.46",
+  "release_date": "2026-12-10",
   "v1_total": 53,
   "v1_core": 4,
   "v1_optional": 49,
