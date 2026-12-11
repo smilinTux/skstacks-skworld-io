@@ -1,21 +1,36 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "release": {
-    "tag": "skstacks-v2.26.46",
-    "date": "2026-12-10",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46",
+    "tag": "skstacks-v2.26.47",
+    "date": "2026-12-11",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47",
     "highlights": [
-      "Patched images refreshed (#654)",
-      "skfence, skfenceha: rebuild the error-pages image when its source changes",
-      "sksso: secrets as Swarm secrets (opt-in), and a way to retire the bootstrap token",
-      "sk-estate: a failed framework fetch fails loudly and leaves estate.yml unchanged",
-      "starter estate: hardware requirements, measured",
-      "skfence, skfenceha, skport: least-privilege Docker API proxies",
-      "sk-estate, sksso: configurable SSO host label (`sso.label`, `sksso.SSO_LABEL`, default `sso`)",
-      "skapp, skhostfw: edge-only reachability for apps (opt-in network isolation)"
+      "starter: Authentik 2026.11.0 for new starter estates",
+      "sk-estate: the SSO checks follow the Authentik release (no redis from 2025.10)",
+      "skpods: private registry login on every swarm node, not only the manager",
+      "skpods: no forced restart on top of a new engine image's rollout",
+      "skbom: opt-in Dependency-Track 5.x (`DTRACK_MAJOR: 5`) and the v4 to v5 migration runbook",
+      "skbom: Dependency-Track 4.14.8 (OIDC login security fix; 4.x support has ended)",
+      "skbackup: restic engine mounts a parent dataset that went from container to file-holding",
+      "sksso: Redis and the base URL follow the Authentik release"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.47",
+      "date": "2026-12-11",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47",
+      "highlights": [
+        "starter: Authentik 2026.11.0 for new starter estates",
+        "sk-estate: the SSO checks follow the Authentik release (no redis from 2025.10)",
+        "skpods: private registry login on every swarm node, not only the manager",
+        "skpods: no forced restart on top of a new engine image's rollout",
+        "skbom: opt-in Dependency-Track 5.x (`DTRACK_MAJOR: 5`) and the v4 to v5 migration runbook",
+        "skbom: Dependency-Track 4.14.8 (OIDC login security fix; 4.x support has ended)",
+        "skbackup: restic engine mounts a parent dataset that went from container to file-holding",
+        "sksso: Redis and the base URL follow the Authentik release"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.46",
       "date": "2026-12-10",
@@ -67,67 +82,57 @@
         "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
         "skpods: Postgres 18 by default, behind the major guard"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.41",
-      "date": "2026-12-06",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.41",
-      "highlights": [
-        "sksec: AppSec starts without the generic rules (default config `crowdsecurity/virtual-patching`)",
-        "skfence, skfenceha: post-quantum hybrid TLS key exchange pinned first",
-        "skpatch: patched image refresh"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
-      "sha": "0fe87c91",
+      "sha": "6a6cbe99",
+      "date": "2026-12-11",
+      "message": "chore(skpatch): patched images from run 48682353896 (#683)",
+      "url": "https://github.com/smilinTux/skstacks/commit/6a6cbe997b7b1b7f9aa3a309a47fe33685558f66"
+    },
+    {
+      "sha": "ba48e3b2",
       "date": "2026-12-10",
-      "message": "fix: fail loudly when no cluster name is set, never a literal default (#677)",
-      "url": "https://github.com/smilinTux/skstacks/commit/0fe87c914c5762ad997bf270dc705fb6888fea2b"
+      "message": "fix(sk-estate): the SSO checks follow the Authentik release, no redis from 2025.10 (#685)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ba48e3b20b9419d976f01ceb1f18221724f08a13"
     },
     {
-      "sha": "84f791aa",
+      "sha": "79dc39c7",
       "date": "2026-12-10",
-      "message": "docs(starter): note SSO server and worker run as host uid 1000 (#673)",
-      "url": "https://github.com/smilinTux/skstacks/commit/84f791aa8acf2ff47e92205eb2bfc941f102d906"
+      "message": "docs(changelog): skstacks-v2.26.47 heading (#684)",
+      "url": "https://github.com/smilinTux/skstacks/commit/79dc39c752265a70e024835f536c4c99c976f134"
     },
     {
-      "sha": "23ce6dc4",
-      "date": "2026-12-09",
-      "message": "docs(changelog): #664 and #665 under Unreleased, not v2.26.46 (#670)",
-      "url": "https://github.com/smilinTux/skstacks/commit/23ce6dc437aab28b7487e3353074b2fa154d70d4"
-    },
-    {
-      "sha": "ba0ea8ec",
+      "sha": "0401ca22",
       "date": "2026-12-10",
-      "message": "sk-estate: doctor verifies the local SSO API with tls.ca_bundle (--cacert), never -k (#665)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ba0ea8ecd01344a7d7ce2a12fc346342f744ac6b"
+      "message": "feat(skbom): opt-in Dependency-Track 5.x and the v4 to v5 migration runbook (draft) (#675)",
+      "url": "https://github.com/smilinTux/skstacks/commit/0401ca220e69ffb89e4a3e2d31142b996d6800ca"
     },
     {
-      "sha": "31b331d8",
+      "sha": "815af58e",
       "date": "2026-12-10",
-      "message": "ci: placement test hardening, HTTPException catch, hash-pinned branding-test install (#664)",
-      "url": "https://github.com/smilinTux/skstacks/commit/31b331d8e6d1f0c120500af30ce5401a38cc8796"
+      "message": "feat(starter): Authentik 2026.11.0 for new starter estates (#682)",
+      "url": "https://github.com/smilinTux/skstacks/commit/815af58e5298bef872bd8e4861cd20f9bfd8fcec"
     },
     {
-      "sha": "bb535b46",
-      "date": "2026-12-10",
-      "message": "ci: run the ansible shards on ubuntu-24.04 while the 26.04 image lacks the Ubuntu archive (#666)",
-      "url": "https://github.com/smilinTux/skstacks/commit/bb535b46a2e43ebf780521a901561e684486174e"
+      "sha": "1fd21865",
+      "date": "2026-12-11",
+      "message": "fix(skbom): Dependency-Track 4.14.8, the OIDC login security fix (#669)",
+      "url": "https://github.com/smilinTux/skstacks/commit/1fd2186596d432676f17bc42e2ee1475fdba6a99"
     },
     {
-      "sha": "948bf502",
-      "date": "2026-12-09",
-      "message": "docs(changelog): skstacks-v2.26.46 heading; patched-image entry (#654) (#667)",
-      "url": "https://github.com/smilinTux/skstacks/commit/948bf5029e4b1f06f10ed0b0394701293fe9a601"
+      "sha": "0ca5704b",
+      "date": "2026-12-11",
+      "message": "skpods: registry login on every swarm node, not only the manager (#676)",
+      "url": "https://github.com/smilinTux/skstacks/commit/0ca5704babb270357ed67824f3f96dcddfe7aa2c"
     },
     {
-      "sha": "81808cf8",
-      "date": "2026-12-10",
-      "message": "sk-estate: one-label checks reject a trailing newline; small test and doc fixes (#661)",
-      "url": "https://github.com/smilinTux/skstacks/commit/81808cf8adb95caf03c3610a3a6fd88780b90fd6"
+      "sha": "319630f2",
+      "date": "2026-12-11",
+      "message": "feat(sksec): CrowdSec 1.8.3 default, refuse an override older than 1.7.8 (#672)",
+      "url": "https://github.com/smilinTux/skstacks/commit/319630f22954e37cbbf0e85675a4daa8941aa820"
     }
   ]
 }

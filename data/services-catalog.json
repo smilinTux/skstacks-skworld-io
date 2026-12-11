@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "0fe87c91",
-    "release": "skstacks-v2.26.46"
+    "commit": "6a6cbe99",
+    "release": "skstacks-v2.26.47"
   },
   "categories": [
     {
@@ -88,7 +88,7 @@
       "tier": "core",
       "category": "edge",
       "purpose": "CrowdSec agent + Traefik bouncer",
-      "upstream": "crowdsec `v1.6.11` + Traefik plugin `v1.8.2` (vendored; old bouncer `0.5.0` only in `forwardauth` mode)",
+      "upstream": "crowdsec `v1.8.3` + Traefik plugin `v1.8.2` (vendored; old bouncer `0.5.0` only in `forwardauth` mode)",
       "in_catalog_doc": true,
       "path": "v1/ansible/core/sksec",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/sksec"
@@ -148,7 +148,7 @@
       "tier": "optional",
       "category": "edge",
       "purpose": "OWASP Dependency-Track (SBOM store + CVE matching), the image-patching half of the skpatch program",
-      "upstream": "Dependency-Track `4.14.7` apiserver + frontend, Postgres `17.7` (all digest-pinned)",
+      "upstream": "Dependency-Track `4.14.8` apiserver + frontend, Postgres `18.7` (all digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skbom",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skbom"
@@ -158,7 +158,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "BookStack wiki + MariaDB",
-      "upstream": "BookStack `v26.09-ls285`, MariaDB `10.11`",
+      "upstream": "BookStack `v26.09-ls285`, MariaDB `12.3.3`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skbook",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skbook"
@@ -178,7 +178,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Dashy service dashboard, Traefik-API discovery",
-      "upstream": "Dashy `4.7.10`",
+      "upstream": "Dashy `4.9.19`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skdash",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdash"
@@ -228,7 +228,7 @@
       "tier": "optional",
       "category": "automation",
       "purpose": "Windmill workflow engine shared by tenant stacks (flows, schedules, webhooks, approvals)",
-      "upstream": "Windmill `1.882.0` + Postgres `17.12` (digest-pinned)",
+      "upstream": "Windmill `1.882.0` + Postgres `18.7` (digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skflow",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skflow"
@@ -258,7 +258,7 @@
       "tier": "optional",
       "category": "automation",
       "purpose": "Forgejo git + CI runners",
-      "upstream": "Forgejo `17.0.2`, runner `11.1.2`",
+      "upstream": "Forgejo `17.0.2`, runner `13.2.1`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skgit",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skgit"
@@ -318,7 +318,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "Nextcloud file sync/collaboration",
-      "upstream": "Nextcloud `31.0.14`, MariaDB `10.11.7`",
+      "upstream": "Nextcloud `35.0.2`, MariaDB `12.3.3`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skhub",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhub"
@@ -328,7 +328,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "Full SMTP/IMAP mail server",
-      "upstream": "docker-mailserver `16.0.1`",
+      "upstream": "docker-mailserver `17.0.0`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skmail",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmail"
@@ -428,7 +428,7 @@
       "tier": "optional",
       "category": "search",
       "purpose": "SearXNG metasearch engine",
-      "upstream": "SearXNG (digest-pinned) + Valkey `8-alpine`",
+      "upstream": "SearXNG (digest-pinned) + Valkey `9.1.3-alpine`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpeek",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpeek"
@@ -438,7 +438,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "Solid pod hosting (WebID + storage per user); engine `nextcloud`: a slim standalone Nextcloud with only the Solid app",
-      "upstream": "instance-built engine image (official Nextcloud + Solid app, digest-pinned), Postgres `17.7`, Redis `8.10.3`",
+      "upstream": "instance-built engine image (official Nextcloud + Solid app, digest-pinned), Postgres `18.7`, Redis `8.10.3`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpods",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpods"
@@ -458,7 +458,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Uptime Kuma status monitoring",
-      "upstream": "Uptime Kuma `2.5.5`",
+      "upstream": "Uptime Kuma `2.5.12`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpulse",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpulse"
@@ -518,7 +518,7 @@
       "tier": "optional",
       "category": "data",
       "purpose": "Garage S3-compatible object storage",
-      "upstream": "Garage `v2.4.1` (digest-pinned)",
+      "upstream": "Garage `v2.5.0` (digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skstor",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skstor"
@@ -538,7 +538,7 @@
       "tier": "optional",
       "category": "data",
       "purpose": "Syncthing continuous file sync",
-      "upstream": "Syncthing `2.0.13` (hardcoded)",
+      "upstream": "Syncthing `2.1.7` (digest-pinned, `SYNCTHING_VERSION`)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/sksync",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksync"
