@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,6 +87,12 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "80e07e3a",
+      "date": "2026-12-12",
+      "message": "chore(skpatch): patched images from run 48907901619 (#686)",
+      "url": "https://github.com/smilinTux/skstacks/commit/80e07e3a4cbbaa694c8593abe4f542c699eaa28d"
+    },
+    {
       "sha": "6a6cbe99",
       "date": "2026-12-11",
       "message": "chore(skpatch): patched images from run 48682353896 (#683)",
@@ -127,12 +133,6 @@
       "date": "2026-12-11",
       "message": "skpods: registry login on every swarm node, not only the manager (#676)",
       "url": "https://github.com/smilinTux/skstacks/commit/0ca5704babb270357ed67824f3f96dcddfe7aa2c"
-    },
-    {
-      "sha": "319630f2",
-      "date": "2026-12-11",
-      "message": "feat(sksec): CrowdSec 1.8.3 default, refuse an override older than 1.7.8 (#672)",
-      "url": "https://github.com/smilinTux/skstacks/commit/319630f22954e37cbbf0e85675a4daa8941aa820"
     }
   ]
 }
