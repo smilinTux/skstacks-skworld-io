@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,6 +87,18 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "6481b956",
+      "date": "2026-12-13",
+      "message": "chore(skpatch): patched images from run 49039293312 (#687)",
+      "url": "https://github.com/smilinTux/skstacks/commit/6481b95681f9b6c9a9aec2c2df27cb75e8ee6b93"
+    },
+    {
+      "sha": "6cbcbca6",
+      "date": "2026-12-13",
+      "message": "fix(skpatch-hosts): watch tries every listed node for the dashboard container (#688)",
+      "url": "https://github.com/smilinTux/skstacks/commit/6cbcbca6f39748c53de555e93c18a2cf1ee3e155"
+    },
+    {
       "sha": "80e07e3a",
       "date": "2026-12-12",
       "message": "chore(skpatch): patched images from run 48907901619 (#686)",
@@ -121,18 +133,6 @@
       "date": "2026-12-10",
       "message": "feat(starter): Authentik 2026.11.0 for new starter estates (#682)",
       "url": "https://github.com/smilinTux/skstacks/commit/815af58e5298bef872bd8e4861cd20f9bfd8fcec"
-    },
-    {
-      "sha": "1fd21865",
-      "date": "2026-12-11",
-      "message": "fix(skbom): Dependency-Track 4.14.8, the OIDC login security fix (#669)",
-      "url": "https://github.com/smilinTux/skstacks/commit/1fd2186596d432676f17bc42e2ee1475fdba6a99"
-    },
-    {
-      "sha": "0ca5704b",
-      "date": "2026-12-11",
-      "message": "skpods: registry login on every swarm node, not only the manager (#676)",
-      "url": "https://github.com/smilinTux/skstacks/commit/0ca5704babb270357ed67824f3f96dcddfe7aa2c"
     }
   ]
 }
