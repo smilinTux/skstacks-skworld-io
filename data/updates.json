@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,6 +87,12 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "5f75827d",
+      "date": "2026-12-14",
+      "message": "chore(skpatch): patched images from run 49175883676 (#689)",
+      "url": "https://github.com/smilinTux/skstacks/commit/5f75827d7a875ef1a6e6ed3396451d18a1f3f284"
+    },
+    {
       "sha": "6481b956",
       "date": "2026-12-13",
       "message": "chore(skpatch): patched images from run 49039293312 (#687)",
@@ -127,12 +133,6 @@
       "date": "2026-12-10",
       "message": "feat(skbom): opt-in Dependency-Track 5.x and the v4 to v5 migration runbook (draft) (#675)",
       "url": "https://github.com/smilinTux/skstacks/commit/0401ca220e69ffb89e4a3e2d31142b996d6800ca"
-    },
-    {
-      "sha": "815af58e",
-      "date": "2026-12-10",
-      "message": "feat(starter): Authentik 2026.11.0 for new starter estates (#682)",
-      "url": "https://github.com/smilinTux/skstacks/commit/815af58e5298bef872bd8e4861cd20f9bfd8fcec"
     }
   ]
 }
