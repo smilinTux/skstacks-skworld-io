@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,6 +87,18 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "38b11871",
+      "date": "2026-12-16",
+      "message": "chore(skpatch): patched images from run 49706880065 (#692)",
+      "url": "https://github.com/smilinTux/skstacks/commit/38b118715ca7a30b4d26db3ecaa1d275533da6ee"
+    },
+    {
+      "sha": "f7bf7ae5",
+      "date": "2026-12-16",
+      "message": "fix(skvector): update with stop-first, not start-first (#691)",
+      "url": "https://github.com/smilinTux/skstacks/commit/f7bf7ae50dd3e1051cb1fdaeb65ed13897039b8c"
+    },
+    {
       "sha": "68032639",
       "date": "2026-12-15",
       "message": "chore(skpatch): patched images from run 49459146233 (#690)",
@@ -121,18 +133,6 @@
       "date": "2026-12-11",
       "message": "chore(skpatch): patched images from run 48682353896 (#683)",
       "url": "https://github.com/smilinTux/skstacks/commit/6a6cbe997b7b1b7f9aa3a309a47fe33685558f66"
-    },
-    {
-      "sha": "ba48e3b2",
-      "date": "2026-12-10",
-      "message": "fix(sk-estate): the SSO checks follow the Authentik release, no redis from 2025.10 (#685)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ba48e3b20b9419d976f01ceb1f18221724f08a13"
-    },
-    {
-      "sha": "79dc39c7",
-      "date": "2026-12-10",
-      "message": "docs(changelog): skstacks-v2.26.47 heading (#684)",
-      "url": "https://github.com/smilinTux/skstacks/commit/79dc39c752265a70e024835f536c4c99c976f134"
     }
   ]
 }
