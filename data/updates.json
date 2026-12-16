@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,6 +87,12 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "68032639",
+      "date": "2026-12-15",
+      "message": "chore(skpatch): patched images from run 49459146233 (#690)",
+      "url": "https://github.com/smilinTux/skstacks/commit/680326397206e62987b5276151bf9bcdbe6dac30"
+    },
+    {
       "sha": "5f75827d",
       "date": "2026-12-14",
       "message": "chore(skpatch): patched images from run 49175883676 (#689)",
@@ -127,12 +133,6 @@
       "date": "2026-12-10",
       "message": "docs(changelog): skstacks-v2.26.47 heading (#684)",
       "url": "https://github.com/smilinTux/skstacks/commit/79dc39c752265a70e024835f536c4c99c976f134"
-    },
-    {
-      "sha": "0401ca22",
-      "date": "2026-12-10",
-      "message": "feat(skbom): opt-in Dependency-Track 5.x and the v4 to v5 migration runbook (draft) (#675)",
-      "url": "https://github.com/smilinTux/skstacks/commit/0401ca220e69ffb89e4a3e2d31142b996d6800ca"
     }
   ]
 }
