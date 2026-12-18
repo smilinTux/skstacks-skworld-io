@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-18",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,6 +87,24 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "fee18791",
+      "date": "2026-12-18",
+      "message": "skhub: add optional PHP-FPM mode and performance tuning (#693)",
+      "url": "https://github.com/smilinTux/skstacks/commit/fee18791a22fa81334142409bc327353e5ed155f"
+    },
+    {
+      "sha": "c77a1245",
+      "date": "2026-12-17",
+      "message": "feat(skhub): configure nextcloud memory limits (#694)",
+      "url": "https://github.com/smilinTux/skstacks/commit/c77a1245f9545028b0ac0c9abe9a34aafed45e7f"
+    },
+    {
+      "sha": "f2ab2739",
+      "date": "2026-12-17",
+      "message": "chore(skpatch): patched images from run 50076749575 (#695)",
+      "url": "https://github.com/smilinTux/skstacks/commit/f2ab2739449efaaaf1977c9335d54c46b7222231"
+    },
+    {
       "sha": "38b11871",
       "date": "2026-12-16",
       "message": "chore(skpatch): patched images from run 49706880065 (#692)",
@@ -115,24 +133,6 @@
       "date": "2026-12-13",
       "message": "chore(skpatch): patched images from run 49039293312 (#687)",
       "url": "https://github.com/smilinTux/skstacks/commit/6481b95681f9b6c9a9aec2c2df27cb75e8ee6b93"
-    },
-    {
-      "sha": "6cbcbca6",
-      "date": "2026-12-13",
-      "message": "fix(skpatch-hosts): watch tries every listed node for the dashboard container (#688)",
-      "url": "https://github.com/smilinTux/skstacks/commit/6cbcbca6f39748c53de555e93c18a2cf1ee3e155"
-    },
-    {
-      "sha": "80e07e3a",
-      "date": "2026-12-12",
-      "message": "chore(skpatch): patched images from run 48907901619 (#686)",
-      "url": "https://github.com/smilinTux/skstacks/commit/80e07e3a4cbbaa694c8593abe4f542c699eaa28d"
-    },
-    {
-      "sha": "6a6cbe99",
-      "date": "2026-12-11",
-      "message": "chore(skpatch): patched images from run 48682353896 (#683)",
-      "url": "https://github.com/smilinTux/skstacks/commit/6a6cbe997b7b1b7f9aa3a309a47fe33685558f66"
     }
   ]
 }
