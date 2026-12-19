@@ -87,6 +87,42 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "f2406b9b",
+      "date": "2026-12-18",
+      "message": "feat(sk-estate): opt-in backups without ZFS (sk-estate backup, restore check) (#701)",
+      "url": "https://github.com/smilinTux/skstacks/commit/f2406b9b4bd171765985d639845c41a60d041ef0"
+    },
+    {
+      "sha": "076f4b65",
+      "date": "2026-12-18",
+      "message": "fix(skapp,sk-estate): check private client networks against the live Docker ranges, harden sk-estate up (#698)",
+      "url": "https://github.com/smilinTux/skstacks/commit/076f4b65e2c3fa7c3d262a47b61e0b2ddc3ab246"
+    },
+    {
+      "sha": "fa59fbd0",
+      "date": "2026-12-18",
+      "message": "docs(starter): fix the guesses a live run had to make (#699)",
+      "url": "https://github.com/smilinTux/skstacks/commit/fa59fbd00da5295195d090533610502de6eb36a4"
+    },
+    {
+      "sha": "9cf477a4",
+      "date": "2026-12-18",
+      "message": "fix(skhostfw): stage the rules file, move it live only after the confirmed load, plus review nits (#696)",
+      "url": "https://github.com/smilinTux/skstacks/commit/9cf477a498d2b81ea370089006bf23f86525a3df"
+    },
+    {
+      "sha": "a67d408b",
+      "date": "2026-12-18",
+      "message": "sk-estate: Cloudflare door by default for new starter estates, Tailscale optional (#697)",
+      "url": "https://github.com/smilinTux/skstacks/commit/a67d408b3fca1d41b0006937aee7b9809b174638"
+    },
+    {
+      "sha": "67e39b86",
+      "date": "2026-12-18",
+      "message": "skfence, skfenceha: error pages off by default, no Docker API proxy (security fix) (#700)",
+      "url": "https://github.com/smilinTux/skstacks/commit/67e39b86e214aae6ad2c6771a0e5070cb0d463c4"
+    },
+    {
       "sha": "fee18791",
       "date": "2026-12-18",
       "message": "skhub: add optional PHP-FPM mode and performance tuning (#693)",
@@ -97,42 +133,6 @@
       "date": "2026-12-17",
       "message": "feat(skhub): configure nextcloud memory limits (#694)",
       "url": "https://github.com/smilinTux/skstacks/commit/c77a1245f9545028b0ac0c9abe9a34aafed45e7f"
-    },
-    {
-      "sha": "f2ab2739",
-      "date": "2026-12-17",
-      "message": "chore(skpatch): patched images from run 50076749575 (#695)",
-      "url": "https://github.com/smilinTux/skstacks/commit/f2ab2739449efaaaf1977c9335d54c46b7222231"
-    },
-    {
-      "sha": "38b11871",
-      "date": "2026-12-16",
-      "message": "chore(skpatch): patched images from run 49706880065 (#692)",
-      "url": "https://github.com/smilinTux/skstacks/commit/38b118715ca7a30b4d26db3ecaa1d275533da6ee"
-    },
-    {
-      "sha": "f7bf7ae5",
-      "date": "2026-12-16",
-      "message": "fix(skvector): update with stop-first, not start-first (#691)",
-      "url": "https://github.com/smilinTux/skstacks/commit/f7bf7ae50dd3e1051cb1fdaeb65ed13897039b8c"
-    },
-    {
-      "sha": "68032639",
-      "date": "2026-12-15",
-      "message": "chore(skpatch): patched images from run 49459146233 (#690)",
-      "url": "https://github.com/smilinTux/skstacks/commit/680326397206e62987b5276151bf9bcdbe6dac30"
-    },
-    {
-      "sha": "5f75827d",
-      "date": "2026-12-14",
-      "message": "chore(skpatch): patched images from run 49175883676 (#689)",
-      "url": "https://github.com/smilinTux/skstacks/commit/5f75827d7a875ef1a6e6ed3396451d18a1f3f284"
-    },
-    {
-      "sha": "6481b956",
-      "date": "2026-12-13",
-      "message": "chore(skpatch): patched images from run 49039293312 (#687)",
-      "url": "https://github.com/smilinTux/skstacks/commit/6481b95681f9b6c9a9aec2c2df27cb75e8ee6b93"
     }
   ]
 }
