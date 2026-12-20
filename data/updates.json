@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "release": {
     "tag": "skstacks-v2.26.47",
     "date": "2026-12-11",
@@ -87,52 +87,52 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "e2dd84e2",
+      "date": "2026-12-20",
+      "message": "docs(changelog): skstacks-v2.26.48 heading (#734)",
+      "url": "https://github.com/smilinTux/skstacks/commit/e2dd84e2a7f808ddc15c2e74de0ed16688da9fd6"
+    },
+    {
+      "sha": "240e4798",
+      "date": "2026-12-20",
+      "message": "chore(skpatch): patched images from run 50609269496 (#733)",
+      "url": "https://github.com/smilinTux/skstacks/commit/240e4798dd22365a5886511a40681b4d39d576ab"
+    },
+    {
+      "sha": "c14717e1",
+      "date": "2026-12-20",
+      "message": "feat(skfenceha): no docker provider by default (narrow socket proxy), staged backend TLS verify, error-pages lows (#704)",
+      "url": "https://github.com/smilinTux/skstacks/commit/c14717e11e6fa1e3480196ab6e37fdd0efd05885"
+    },
+    {
+      "sha": "453d3dba",
+      "date": "2026-12-20",
+      "message": "chore(images): bump defaults with fixable app-level HIGH/CRITICAL CVEs (#732)",
+      "url": "https://github.com/smilinTux/skstacks/commit/453d3dba50eba7547f75a8f0c24849750937953b"
+    },
+    {
+      "sha": "0263b295",
+      "date": "2026-12-20",
+      "message": "renovate: open every pending update each week; sk-estate requests 2.34.2 (#705)",
+      "url": "https://github.com/smilinTux/skstacks/commit/0263b29549c59390372b454b9c95ea7efacb562d"
+    },
+    {
+      "sha": "bfa5a91d",
+      "date": "2026-12-20",
+      "message": "skstream: restart a hung host-level Plex (autoheal timer) (#703)",
+      "url": "https://github.com/smilinTux/skstacks/commit/bfa5a91d064de4a935cb511709d7fefe8dd5db11"
+    },
+    {
+      "sha": "a65b473b",
+      "date": "2026-12-19",
+      "message": "chore(skpatch): patched images from run 50493162282 (#702)",
+      "url": "https://github.com/smilinTux/skstacks/commit/a65b473bb6f26988546631661a8d65df6e5179c0"
+    },
+    {
       "sha": "f2406b9b",
       "date": "2026-12-18",
       "message": "feat(sk-estate): opt-in backups without ZFS (sk-estate backup, restore check) (#701)",
       "url": "https://github.com/smilinTux/skstacks/commit/f2406b9b4bd171765985d639845c41a60d041ef0"
-    },
-    {
-      "sha": "076f4b65",
-      "date": "2026-12-18",
-      "message": "fix(skapp,sk-estate): check private client networks against the live Docker ranges, harden sk-estate up (#698)",
-      "url": "https://github.com/smilinTux/skstacks/commit/076f4b65e2c3fa7c3d262a47b61e0b2ddc3ab246"
-    },
-    {
-      "sha": "fa59fbd0",
-      "date": "2026-12-18",
-      "message": "docs(starter): fix the guesses a live run had to make (#699)",
-      "url": "https://github.com/smilinTux/skstacks/commit/fa59fbd00da5295195d090533610502de6eb36a4"
-    },
-    {
-      "sha": "9cf477a4",
-      "date": "2026-12-18",
-      "message": "fix(skhostfw): stage the rules file, move it live only after the confirmed load, plus review nits (#696)",
-      "url": "https://github.com/smilinTux/skstacks/commit/9cf477a498d2b81ea370089006bf23f86525a3df"
-    },
-    {
-      "sha": "a67d408b",
-      "date": "2026-12-18",
-      "message": "sk-estate: Cloudflare door by default for new starter estates, Tailscale optional (#697)",
-      "url": "https://github.com/smilinTux/skstacks/commit/a67d408b3fca1d41b0006937aee7b9809b174638"
-    },
-    {
-      "sha": "67e39b86",
-      "date": "2026-12-18",
-      "message": "skfence, skfenceha: error pages off by default, no Docker API proxy (security fix) (#700)",
-      "url": "https://github.com/smilinTux/skstacks/commit/67e39b86e214aae6ad2c6771a0e5070cb0d463c4"
-    },
-    {
-      "sha": "fee18791",
-      "date": "2026-12-18",
-      "message": "skhub: add optional PHP-FPM mode and performance tuning (#693)",
-      "url": "https://github.com/smilinTux/skstacks/commit/fee18791a22fa81334142409bc327353e5ed155f"
-    },
-    {
-      "sha": "c77a1245",
-      "date": "2026-12-17",
-      "message": "feat(skhub): configure nextcloud memory limits (#694)",
-      "url": "https://github.com/smilinTux/skstacks/commit/c77a1245f9545028b0ac0c9abe9a34aafed45e7f"
     }
   ]
 }

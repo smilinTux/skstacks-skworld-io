@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "f2406b9b",
+    "commit": "e2dd84e2",
     "release": "skstacks-v2.26.47"
   },
   "categories": [
@@ -58,7 +58,7 @@
       "tier": "core",
       "category": "edge",
       "purpose": "Single-node Traefik edge (reverse proxy/TLS)",
-      "upstream": "Traefik `v3.7.19`",
+      "upstream": "Traefik `v3.7.23`",
       "in_catalog_doc": true,
       "path": "v1/ansible/core/skfence",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/skfence"
@@ -68,7 +68,7 @@
       "tier": "core",
       "category": "edge",
       "purpose": "HA multi-manager Traefik edge",
-      "upstream": "Traefik `v3.7.19`",
+      "upstream": "Traefik `v3.7.23`",
       "in_catalog_doc": true,
       "path": "v1/ansible/core/skfenceha",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/core/skfenceha"
@@ -98,7 +98,7 @@
       "tier": "optional",
       "category": "edge",
       "purpose": "Continuous CVE detection: the Detect step of the suite (Defend sksec, Detect skaegis, Remediate skpatch)",
-      "upstream": "Wazuh `4.14.10` indexer + manager + dashboard (upstream, digest-pinned)",
+      "upstream": "Wazuh `4.14.11` indexer + manager + dashboard (upstream, digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skaegis",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skaegis"
@@ -198,7 +198,7 @@
       "tier": "optional",
       "category": "other",
       "purpose": "The Cloudflare door: a tunnel (created by API or from a pasted token), its ingress list, the estate's DNS records and a `cloudflared` connector on its own overlay, or DNS records only; part of the Starter Estate kit",
-      "upstream": "cloudflared `2026.11.2` (digest-pinned)",
+      "upstream": "cloudflared `2026.12.2` (digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skdoor",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdoor"
@@ -258,7 +258,7 @@
       "tier": "optional",
       "category": "automation",
       "purpose": "Forgejo git + CI runners",
-      "upstream": "Forgejo `17.0.2`, runner `13.2.1`",
+      "upstream": "Forgejo `17.0.4`, runner `13.2.1`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skgit",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skgit"
@@ -358,7 +358,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Observability stack (metrics, logs, alerts, optional profiles)",
-      "upstream": "VictoriaMetrics `v1.155.0`, Grafana Alloy `v1.21.3`, Loki `3.7.10`, Grafana `13.3.1`, Alertmanager `v0.35.0` (all digest-pinned, `pins.yml`)",
+      "upstream": "VictoriaMetrics `v1.157.0`, Grafana Alloy `v1.21.3`, Loki `3.7.10`, Grafana `13.3.1`, Alertmanager `v0.35.0` (all digest-pinned, `pins.yml`)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skmon",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmon"
@@ -448,7 +448,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Portainer CE (Swarm web UI)",
-      "upstream": "Portainer CE `2.45.4`",
+      "upstream": "Portainer CE `2.45.6`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skport",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skport"
@@ -488,7 +488,7 @@
       "tier": "optional",
       "category": "edge",
       "purpose": "CrowdSec Web UI",
-      "upstream": "ghcr.io/theduffman85/crowdsec-web-ui:2026.11.12",
+      "upstream": "ghcr.io/theduffman85/crowdsec-web-ui:2026.12.11",
       "in_catalog_doc": false,
       "path": "v1/ansible/optional/sksec-web",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksec-web"
