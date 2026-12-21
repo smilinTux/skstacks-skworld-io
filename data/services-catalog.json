@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "e2dd84e2",
-    "release": "skstacks-v2.26.47"
+    "commit": "93b9282f",
+    "release": "skstacks-v2.26.48"
   },
   "categories": [
     {
@@ -158,7 +158,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "BookStack wiki + MariaDB",
-      "upstream": "BookStack `v26.09-ls285`, MariaDB `12.3.3`",
+      "upstream": "BookStack `v26.09-ls285`, MariaDB `12.3.4`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skbook",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skbook"
@@ -178,7 +178,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Dashy service dashboard, Traefik-API discovery",
-      "upstream": "Dashy `4.9.19`",
+      "upstream": "Dashy `4.10.4`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skdash",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdash"
@@ -318,7 +318,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "Nextcloud file sync/collaboration",
-      "upstream": "Nextcloud `35.0.2`, MariaDB `12.3.3`",
+      "upstream": "Nextcloud `35.0.2`, MariaDB `12.3.4`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skhub",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhub"
@@ -348,7 +348,7 @@
       "tier": "optional",
       "category": "identity",
       "purpose": "Netbird self-hosted WireGuard mesh VPN",
-      "upstream": "netbird `0.83.2` (mgmt/signal/relay), dashboard `v2.98.0`",
+      "upstream": "netbird `0.85.2` (mgmt/signal/relay), dashboard `v2.102.1`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skmesh",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmesh"
@@ -358,7 +358,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Observability stack (metrics, logs, alerts, optional profiles)",
-      "upstream": "VictoriaMetrics `v1.157.0`, Grafana Alloy `v1.21.3`, Loki `3.7.10`, Grafana `13.3.1`, Alertmanager `v0.35.0` (all digest-pinned, `pins.yml`)",
+      "upstream": "VictoriaMetrics `v1.157.0`, Grafana Alloy `v1.21.3`, Loki `3.7.11`, Grafana `13.3.2`, Alertmanager `v0.35.1` (all digest-pinned, `pins.yml`)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skmon",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmon"
@@ -368,7 +368,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Network flow visibility: Akvorado flow collector and console (Kafka + ClickHouse), optional live view",
-      "upstream": "Akvorado `2026.10.1`, Kafka `4.3.2` (digest-pinned), ClickHouse `26.8`, Caddy `2.11.9` (tag-pinned)",
+      "upstream": "Akvorado `2026.10.1`, Kafka `4.4.0` (digest-pinned), ClickHouse `26.8`, Caddy `2.11.9` (tag-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/sknet",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sknet"
@@ -418,7 +418,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "Stirling-PDF toolkit",
-      "upstream": "Stirling-PDF `3.5.0`",
+      "upstream": "Stirling-PDF `3.6.2`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpdf",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpdf"
@@ -428,7 +428,7 @@
       "tier": "optional",
       "category": "search",
       "purpose": "SearXNG metasearch engine",
-      "upstream": "SearXNG (digest-pinned) + Valkey `9.1.3-alpine`",
+      "upstream": "SearXNG (digest-pinned) + Valkey `9.2.2-alpine`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpeek",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpeek"
@@ -458,7 +458,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Uptime Kuma status monitoring",
-      "upstream": "Uptime Kuma `2.5.12`",
+      "upstream": "Uptime Kuma `2.5.13`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpulse",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpulse"
@@ -518,7 +518,7 @@
       "tier": "optional",
       "category": "data",
       "purpose": "Garage S3-compatible object storage",
-      "upstream": "Garage `v2.5.0` (digest-pinned)",
+      "upstream": "Garage `v2.6.0` (digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skstor",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skstor"
@@ -538,7 +538,7 @@
       "tier": "optional",
       "category": "data",
       "purpose": "Syncthing continuous file sync",
-      "upstream": "Syncthing `2.1.7` (digest-pinned, `SYNCTHING_VERSION`)",
+      "upstream": "Syncthing `2.2.0` (digest-pinned, `SYNCTHING_VERSION`)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/sksync",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksync"
@@ -598,7 +598,7 @@
       "layer": "core",
       "purpose": "Internal PKI / mTLS: step-ca for ACME internal cert issuance, X.509 mTLS service identity, and SSH CA.",
       "provider": "step-ca (ACME for internal endpoints, X.509 mTLS, SSH certificate authority)",
-      "image": "smallstep/step-ca:0.30.2",
+      "image": "smallstep/step-ca:0.31.0",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v2/core/skca"
     },
     {
@@ -622,7 +622,7 @@
       "layer": "core",
       "purpose": "Secrets management: the SKSecretBackend port; vault-file / HashiCorp Vault / CapAuth adapters, all sharing the same interface.",
       "provider": "SKSecretBackend interface (secrets/interface.py): OpenBao (HA Raft, default) / vault-file (AES-256) / SOPS+age / CapAuth (PGP); HashiCorp Vault = compatible alt",
-      "image": "openbao/openbao:2.7.3",
+      "image": "openbao/openbao:2.7.4",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v2/core/skvault"
     },
     {
@@ -742,7 +742,7 @@
       "layer": "compute",
       "purpose": "Object / S3 storage: Garage (replaces archived MinIO Apr 2026; single binary, AGPLv3, S3-compatible).",
       "provider": "Garage (AGPLv3, single binary, S3-compatible); SeaweedFS for Object-Lock / large scale",
-      "image": "dxflrs/garage:v2.5.0",
+      "image": "dxflrs/garage:v2.6.0",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v2/compute/skobject"
     },
     {

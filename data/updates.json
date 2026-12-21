@@ -1,21 +1,36 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "release": {
-    "tag": "skstacks-v2.26.47",
-    "date": "2026-12-11",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47",
+    "tag": "skstacks-v2.26.48",
+    "date": "2026-12-20",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.48",
     "highlights": [
-      "starter: Authentik 2026.11.0 for new starter estates",
-      "sk-estate: the SSO checks follow the Authentik release (no redis from 2025.10)",
-      "skpods: private registry login on every swarm node, not only the manager",
-      "skpods: no forced restart on top of a new engine image's rollout",
-      "skbom: opt-in Dependency-Track 5.x (`DTRACK_MAJOR: 5`) and the v4 to v5 migration runbook",
-      "skbom: Dependency-Track 4.14.8 (OIDC login security fix; 4.x support has ended)",
-      "skbackup: restic engine mounts a parent dataset that went from container to file-holding",
-      "sksso: Redis and the base URL follow the Authentik release"
+      "skfenceha: no docker provider by default, so the Traefik socket proxy drops CONTAINERS and EVENTS (security; the default changes)",
+      "skfence, skfenceha, sksso: named backend transports and a staged backend TLS verify switch (no change by default)",
+      "skfence, skfenceha: error-pages follow-ups (one-pass page fill, generic Server header, narrower debug proxy)",
+      "skfence, skfenceha: error pages no longer expose swarm inventory (security fix; the default changes)",
+      "skapp: private client networks are checked against the live Docker ranges",
+      "sk-estate up: hardening from the SE-06b review",
+      "Image bumps for application-level CVEs (Go, Node, Python, Java and .NET libraries)",
+      "skhub: make Nextcloud and cron memory limits configurable"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.48",
+      "date": "2026-12-20",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.48",
+      "highlights": [
+        "skfenceha: no docker provider by default, so the Traefik socket proxy drops CONTAINERS and EVENTS (security; the default changes)",
+        "skfence, skfenceha, sksso: named backend transports and a staged backend TLS verify switch (no change by default)",
+        "skfence, skfenceha: error-pages follow-ups (one-pass page fill, generic Server header, narrower debug proxy)",
+        "skfence, skfenceha: error pages no longer expose swarm inventory (security fix; the default changes)",
+        "skapp: private client networks are checked against the live Docker ranges",
+        "sk-estate up: hardening from the SE-06b review",
+        "Image bumps for application-level CVEs (Go, Node, Python, Java and .NET libraries)",
+        "skhub: make Nextcloud and cron memory limits configurable"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.47",
       "date": "2026-12-11",
@@ -71,21 +86,16 @@
       "highlights": [
         "skflow, skbom, skai: Postgres 18 by default; the major guard reads pgvector tags and skai's layout"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.42",
-      "date": "2026-12-06",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.42",
-      "highlights": [
-        "docs(starter-estate): Tailscale account and auth key guide, for humans and agents",
-        "skhub: optional switch to turn off demo files for new accounts",
-        "skpods, skstor: optional TLS on the links that can leave a host (Postgres, S3)",
-        "skpods: Postgres 18 by default, behind the major guard"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
+    {
+      "sha": "93b9282f",
+      "date": "2026-12-21",
+      "message": "chore(deps): weekly train for v2.26.49, every open non-major Renovate update (#740)",
+      "url": "https://github.com/smilinTux/skstacks/commit/93b9282fc2384bf7e53d369f75817fef9e8e93be"
+    },
     {
       "sha": "e2dd84e2",
       "date": "2026-12-20",
@@ -127,12 +137,6 @@
       "date": "2026-12-19",
       "message": "chore(skpatch): patched images from run 50493162282 (#702)",
       "url": "https://github.com/smilinTux/skstacks/commit/a65b473bb6f26988546631661a8d65df6e5179c0"
-    },
-    {
-      "sha": "f2406b9b",
-      "date": "2026-12-18",
-      "message": "feat(sk-estate): opt-in backups without ZFS (sk-estate backup, restore check) (#701)",
-      "url": "https://github.com/smilinTux/skstacks/commit/f2406b9b4bd171765985d639845c41a60d041ef0"
     }
   ]
 }

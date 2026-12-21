@@ -66,7 +66,7 @@
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch between light and dark theme">theme</button>
       </nav>
     </div>
-    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.47<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
+    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.48<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
     <h1>Your services, on metal you own.</h1>
     <p class="sub"><strong>SKStacks</strong> is the public framework production SKWorld clusters run on: <!-- gen:inline:v1_total -->53<!-- /gen:inline:v1_total --> self-hosted services for Docker Swarm, each one a pinned open-source upstream. Your private instance pins a release tag, keeps the secrets, and deploys only what you pick.</p>
     <div class="cta">
@@ -100,13 +100,13 @@
     <div class="spot-eyebrow">Generated from the framework repo</div>
     <div class="stat-grid">
 <!-- gen:stats -->
-<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.47</span><span class="stat-sub">2026-12-11</span></div>
+<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.48</span><span class="stat-sub">2026-12-20</span></div>
 <div class="stat-tile"><span class="stat-label">v1 services</span><span class="stat-value">53</span><span class="stat-sub">4 core, 49 optional</span></div>
 <div class="stat-tile"><span class="stat-label">Categories</span><span class="stat-value">9</span><span class="stat-sub">grouped below</span></div>
 <div class="stat-tile"><span class="stat-label">v2 descriptors</span><span class="stat-value">28</span><span class="stat-sub">in development</span></div>
 <!-- /gen:stats -->
     </div>
-    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->e2dd84e2<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-20<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
+    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->93b9282f<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-21<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
   </section>
 
   <section class="sec" id="services">
@@ -143,7 +143,7 @@
   <p class="cat-blurb">Single sign-on, mesh VPN and remote access.</p>
   <div class="pgrid">
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdesk"><span class="pname">skdesk <span class="tier">optional</span></span><span class="pblurb">RustDesk relay (hbbs/hbbr)</span><span class="phost">rustdesk-server (digest-pinned)</span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmesh"><span class="pname">skmesh <span class="tier">optional</span></span><span class="pblurb">Netbird self-hosted WireGuard mesh VPN</span><span class="phost">netbird <code>0.83.2</code> (mgmt/signal/relay), dashboard <code>v2.98.0</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmesh"><span class="pname">skmesh <span class="tier">optional</span></span><span class="pblurb">Netbird self-hosted WireGuard mesh VPN</span><span class="phost">netbird <code>0.85.2</code> (mgmt/signal/relay), dashboard <code>v2.102.1</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skrac"><span class="pname">skrac <span class="tier">optional</span></span><span class="pblurb">MeshCentral on the swarm: remote access and device management</span><span class="phost">ghcr.io/ylianst/meshcentral:1.3.2</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksso"><span class="pname">sksso <span class="tier">optional</span></span><span class="pblurb">Authentik OIDC identity provider</span><span class="phost">Authentik <code>2024.4.2</code></span></a>
   </div>
@@ -152,12 +152,12 @@
   <div class="cat-head"><h3>Observability and operations</h3><span class="cat-count">7</span></div>
   <p class="cat-blurb">Metrics, logs, alerts, uptime, flow visibility, health checks and cluster UIs.</p>
   <div class="pgrid">
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdash"><span class="pname">skdash <span class="tier">optional</span></span><span class="pblurb">Dashy service dashboard, Traefik-API discovery</span><span class="phost">Dashy <code>4.9.19</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdash"><span class="pname">skdash <span class="tier">optional</span></span><span class="pblurb">Dashy service dashboard, Traefik-API discovery</span><span class="phost">Dashy <code>4.10.4</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhealth"><span class="pname">skhealth <span class="tier">optional</span></span><span class="pblurb">Lightweight infrastructure health checks with alerts</span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmon"><span class="pname">skmon <span class="tier">optional</span></span><span class="pblurb">Observability stack (metrics, logs, alerts, optional profiles)</span><span class="phost">VictoriaMetrics <code>v1.157.0</code>, Grafana Alloy <code>v1.21.3</code>, Loki <code>3.7.10</code>, Grafana <code>13.3.1</code>, Alertmanager <code>v0.35.0</code> (all digest-pinned, <code>pins.yml</code>)</span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sknet"><span class="pname">sknet <span class="tier">optional</span></span><span class="pblurb">Network flow visibility: Akvorado flow collector and console (Kafka + ClickHouse), optional live view</span><span class="phost">Akvorado <code>2026.10.1</code>, Kafka <code>4.3.2</code> (digest-pinned), ClickHouse <code>26.8</code>, Caddy <code>2.11.9</code> (tag-pinned)</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmon"><span class="pname">skmon <span class="tier">optional</span></span><span class="pblurb">Observability stack (metrics, logs, alerts, optional profiles)</span><span class="phost">VictoriaMetrics <code>v1.157.0</code>, Grafana Alloy <code>v1.21.3</code>, Loki <code>3.7.11</code>, Grafana <code>13.3.2</code>, Alertmanager <code>v0.35.1</code> (all digest-pinned, <code>pins.yml</code>)</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sknet"><span class="pname">sknet <span class="tier">optional</span></span><span class="pblurb">Network flow visibility: Akvorado flow collector and console (Kafka + ClickHouse), optional live view</span><span class="phost">Akvorado <code>2026.10.1</code>, Kafka <code>4.4.0</code> (digest-pinned), ClickHouse <code>26.8</code>, Caddy <code>2.11.9</code> (tag-pinned)</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skport"><span class="pname">skport <span class="tier">optional</span></span><span class="pblurb">Portainer CE (Swarm web UI)</span><span class="phost">Portainer CE <code>2.45.6</code></span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpulse"><span class="pname">skpulse <span class="tier">optional</span></span><span class="pblurb">Uptime Kuma status monitoring</span><span class="phost">Uptime Kuma <code>2.5.12</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpulse"><span class="pname">skpulse <span class="tier">optional</span></span><span class="pblurb">Uptime Kuma status monitoring</span><span class="phost">Uptime Kuma <code>2.5.13</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skwhoami"><span class="pname">skwhoami <span class="tier">optional</span></span><span class="pblurb">traefik/whoami echo/test service</span><span class="phost">traefik/whoami <code>v1.12.0</code></span></a>
   </div>
 </div>
@@ -169,8 +169,8 @@
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skgraph"><span class="pname">skgraph <span class="tier">optional</span></span><span class="pblurb">FalkorDB graph database (Redis protocol)</span><span class="phost">FalkorDB <code>v4.18.8</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmem-pg"><span class="pname">skmem-pg <span class="tier">optional</span></span><span class="pblurb">Postgres 17 + pgvector + pg_search + AGE</span><span class="phost">Postgres 17 custom image <code>pg17-bm25-age</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skreg"><span class="pname">skreg <span class="tier">optional</span></span><span class="pblurb">Docker Registry v2</span><span class="phost"><code>registry:2</code> (floating)</span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skstor"><span class="pname">skstor <span class="tier">optional</span></span><span class="pblurb">Garage S3-compatible object storage</span><span class="phost">Garage <code>v2.5.0</code> (digest-pinned)</span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksync"><span class="pname">sksync <span class="tier">optional</span></span><span class="pblurb">Syncthing continuous file sync</span><span class="phost">Syncthing <code>2.1.7</code> (digest-pinned, <code>SYNCTHING_VERSION</code>)</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skstor"><span class="pname">skstor <span class="tier">optional</span></span><span class="pblurb">Garage S3-compatible object storage</span><span class="phost">Garage <code>v2.6.0</code> (digest-pinned)</span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/sksync"><span class="pname">sksync <span class="tier">optional</span></span><span class="pblurb">Syncthing continuous file sync</span><span class="phost">Syncthing <code>2.2.0</code> (digest-pinned, <code>SYNCTHING_VERSION</code>)</span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skvector"><span class="pname">skvector <span class="tier">optional</span></span><span class="pblurb">Qdrant vector database</span><span class="phost">Qdrant <code>v1.17.0</code></span></a>
   </div>
 </div>
@@ -179,11 +179,11 @@
   <p class="cat-blurb">Files, wiki, tasks, mail, PDFs, Solid pods and published pages.</p>
   <div class="pgrid">
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skboard"><span class="pname">skboard <span class="tier">optional</span></span><span class="pblurb">Vikunja task board (sqlite)</span><span class="phost">Vikunja <code>2.8.0</code></span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skbook"><span class="pname">skbook <span class="tier">optional</span></span><span class="pblurb">BookStack wiki + MariaDB</span><span class="phost">BookStack <code>v26.09-ls285</code>, MariaDB <code>12.3.3</code></span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhub"><span class="pname">skhub <span class="tier">optional</span></span><span class="pblurb">Nextcloud file sync/collaboration</span><span class="phost">Nextcloud <code>35.0.2</code>, MariaDB <code>12.3.3</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skbook"><span class="pname">skbook <span class="tier">optional</span></span><span class="pblurb">BookStack wiki + MariaDB</span><span class="phost">BookStack <code>v26.09-ls285</code>, MariaDB <code>12.3.4</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhub"><span class="pname">skhub <span class="tier">optional</span></span><span class="pblurb">Nextcloud file sync/collaboration</span><span class="phost">Nextcloud <code>35.0.2</code>, MariaDB <code>12.3.4</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmail"><span class="pname">skmail <span class="tier">optional</span></span><span class="pblurb">Full SMTP/IMAP mail server</span><span class="phost">docker-mailserver <code>17.0.0</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpages"><span class="pname">skpages <span class="tier">optional</span></span><span class="pblurb">Agent-published HTML pages</span><span class="phost">caddy:2.11.9-alpine</span></a>
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpdf"><span class="pname">skpdf <span class="tier">optional</span></span><span class="pblurb">Stirling-PDF toolkit</span><span class="phost">Stirling-PDF <code>3.5.0</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpdf"><span class="pname">skpdf <span class="tier">optional</span></span><span class="pblurb">Stirling-PDF toolkit</span><span class="phost">Stirling-PDF <code>3.6.2</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpods"><span class="pname">skpods <span class="tier">optional</span></span><span class="pblurb">Solid pod hosting (WebID + storage per user); engine <code>nextcloud</code>: a slim standalone Nextcloud with only the Solid app</span><span class="phost">instance-built engine image (official Nextcloud + Solid app, digest-pinned), Postgres <code>18.7</code>, Redis <code>8.10.3</code></span></a>
   </div>
 </div>
@@ -203,7 +203,7 @@
   <div class="cat-head"><h3>Search and AI</h3><span class="cat-count">2</span></div>
   <p class="cat-blurb">Private metasearch and an AI search front end.</p>
   <div class="pgrid">
-    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpeek"><span class="pname">skpeek <span class="tier">optional</span></span><span class="pblurb">SearXNG metasearch engine</span><span class="phost">SearXNG (digest-pinned) + Valkey <code>9.1.3-alpine</code></span></a>
+    <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpeek"><span class="pname">skpeek <span class="tier">optional</span></span><span class="pblurb">SearXNG metasearch engine</span><span class="phost">SearXNG (digest-pinned) + Valkey <code>9.2.2-alpine</code></span></a>
     <a class="pcard" href="https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skseek"><span class="pname">skseek <span class="tier">optional</span></span><span class="pblurb">Perplexica AI search UI</span><span class="phost">Perplexica (digest-pinned)</span></a>
   </div>
 </div>
@@ -270,18 +270,18 @@
     <p>Instances pin tags, not branches. Each <code>skstacks-v2.X.Y</code> tag points at the exact commit that was tested, and its CHANGELOG section says what an instance has to do, if anything, before it rolls.</p>
     <div class="panel">
 <!-- gen:release -->
-<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47"><code>skstacks-v2.26.47</code></a> <span class="rel-date">2026-12-11</span></p>
+<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.48"><code>skstacks-v2.26.48</code></a> <span class="rel-date">2026-12-20</span></p>
 <ul class="plist">
-  <li>starter: Authentik 2026.11.0 for new starter estates</li>
-  <li>sk-estate: the SSO checks follow the Authentik release (no redis from 2025.10)</li>
-  <li>skpods: private registry login on every swarm node, not only the manager</li>
-  <li>skpods: no forced restart on top of a new engine image&#x27;s rollout</li>
-  <li>skbom: opt-in Dependency-Track 5.x (<code>DTRACK_MAJOR: 5</code>) and the v4 to v5 migration runbook</li>
-  <li>skbom: Dependency-Track 4.14.8 (OIDC login security fix; 4.x support has ended)</li>
-  <li>skbackup: restic engine mounts a parent dataset that went from container to file-holding</li>
-  <li>sksso: Redis and the base URL follow the Authentik release</li>
+  <li>skfenceha: no docker provider by default, so the Traefik socket proxy drops CONTAINERS and EVENTS (security; the default changes)</li>
+  <li>skfence, skfenceha, sksso: named backend transports and a staged backend TLS verify switch (no change by default)</li>
+  <li>skfence, skfenceha: error-pages follow-ups (one-pass page fill, generic Server header, narrower debug proxy)</li>
+  <li>skfence, skfenceha: error pages no longer expose swarm inventory (security fix; the default changes)</li>
+  <li>skapp: private client networks are checked against the live Docker ranges</li>
+  <li>sk-estate up: hardening from the SE-06b review</li>
+  <li>Image bumps for application-level CVEs (Go, Node, Python, Java and .NET libraries)</li>
+  <li>skhub: make Nextcloud and cron memory limits configurable</li>
 </ul>
-<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46">v2.26.46</a> (2026-12-10) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45">v2.26.45</a> (2026-12-08) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44">v2.26.44</a> (2026-12-07) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.43">v2.26.43</a> (2026-12-07) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.42">v2.26.42</a> (2026-12-06)</p>
+<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47">v2.26.47</a> (2026-12-11) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46">v2.26.46</a> (2026-12-10) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45">v2.26.45</a> (2026-12-08) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44">v2.26.44</a> (2026-12-07) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.43">v2.26.43</a> (2026-12-07)</p>
 <!-- /gen:release -->
       <p class="meta" style="margin-top:.6rem"><a href="https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md">Full CHANGELOG</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/testing.md">How a release is tested</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/dependency-updates.md">Dependency updates</a></p>
     </div>
