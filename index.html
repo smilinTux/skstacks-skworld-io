@@ -66,7 +66,7 @@
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch between light and dark theme">theme</button>
       </nav>
     </div>
-    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.48<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
+    <span class="eyebrow">SKWorld &middot; Sovereign infrastructure &middot; <!-- gen:inline:release -->skstacks-v2.26.49<!-- /gen:inline:release --> &middot; AGPL-3.0</span>
     <h1>Your services, on metal you own.</h1>
     <p class="sub"><strong>SKStacks</strong> is the public framework production SKWorld clusters run on: <!-- gen:inline:v1_total -->53<!-- /gen:inline:v1_total --> self-hosted services for Docker Swarm, each one a pinned open-source upstream. Your private instance pins a release tag, keeps the secrets, and deploys only what you pick.</p>
     <div class="cta">
@@ -100,13 +100,13 @@
     <div class="spot-eyebrow">Generated from the framework repo</div>
     <div class="stat-grid">
 <!-- gen:stats -->
-<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.48</span><span class="stat-sub">2026-12-20</span></div>
+<div class="stat-tile"><span class="stat-label">Latest release</span><span class="stat-value">v2.26.49</span><span class="stat-sub">2026-12-21</span></div>
 <div class="stat-tile"><span class="stat-label">v1 services</span><span class="stat-value">53</span><span class="stat-sub">4 core, 49 optional</span></div>
 <div class="stat-tile"><span class="stat-label">Categories</span><span class="stat-value">9</span><span class="stat-sub">grouped below</span></div>
 <div class="stat-tile"><span class="stat-label">v2 descriptors</span><span class="stat-value">28</span><span class="stat-sub">in development</span></div>
 <!-- /gen:stats -->
     </div>
-    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->93b9282f<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-21<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
+    <p class="meta">Counts and the release are read from <a href="https://github.com/smilinTux/skstacks">smilinTux/skstacks</a> by <a href="https://github.com/smilinTux/skstacks-skworld-io/blob/main/scripts/gen-data.py"><code>scripts/gen-data.py</code></a> at upstream commit <code><!-- gen:inline:upstream_commit -->d9a60e4b<!-- /gen:inline:upstream_commit --></code> (<!-- gen:inline:generated -->2026-12-21<!-- /gen:inline:generated -->). Raw data: <a href="data/services-catalog.json">services-catalog.json</a>.</p>
   </section>
 
   <section class="sec" id="services">
@@ -270,18 +270,11 @@
     <p>Instances pin tags, not branches. Each <code>skstacks-v2.X.Y</code> tag points at the exact commit that was tested, and its CHANGELOG section says what an instance has to do, if anything, before it rolls.</p>
     <div class="panel">
 <!-- gen:release -->
-<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.48"><code>skstacks-v2.26.48</code></a> <span class="rel-date">2026-12-20</span></p>
+<p class="rel-tag"><a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.49"><code>skstacks-v2.26.49</code></a> <span class="rel-date">2026-12-21</span></p>
 <ul class="plist">
-  <li>skfenceha: no docker provider by default, so the Traefik socket proxy drops CONTAINERS and EVENTS (security; the default changes)</li>
-  <li>skfence, skfenceha, sksso: named backend transports and a staged backend TLS verify switch (no change by default)</li>
-  <li>skfence, skfenceha: error-pages follow-ups (one-pass page fill, generic Server header, narrower debug proxy)</li>
-  <li>skfence, skfenceha: error pages no longer expose swarm inventory (security fix; the default changes)</li>
-  <li>skapp: private client networks are checked against the live Docker ranges</li>
-  <li>sk-estate up: hardening from the SE-06b review</li>
-  <li>Image bumps for application-level CVEs (Go, Node, Python, Java and .NET libraries)</li>
-  <li>skhub: make Nextcloud and cron memory limits configurable</li>
+  <li>Weekly dependency train: every open non-major Renovate update in one batch (no vault change needed)</li>
 </ul>
-<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47">v2.26.47</a> (2026-12-11) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46">v2.26.46</a> (2026-12-10) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45">v2.26.45</a> (2026-12-08) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44">v2.26.44</a> (2026-12-07) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.43">v2.26.43</a> (2026-12-07)</p>
+<p class="meta">Earlier: <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.48">v2.26.48</a> (2026-12-20) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.47">v2.26.47</a> (2026-12-11) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46">v2.26.46</a> (2026-12-10) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45">v2.26.45</a> (2026-12-08) &middot; <a href="https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44">v2.26.44</a> (2026-12-07)</p>
 <!-- /gen:release -->
       <p class="meta" style="margin-top:.6rem"><a href="https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md">Full CHANGELOG</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/testing.md">How a release is tested</a> &middot; <a href="https://github.com/smilinTux/skstacks/blob/main/docs/dependency-updates.md">Dependency updates</a></p>
     </div>

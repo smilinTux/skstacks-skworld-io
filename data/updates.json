@@ -1,21 +1,22 @@
 {
   "generated": "2026-12-21",
   "release": {
-    "tag": "skstacks-v2.26.48",
-    "date": "2026-12-20",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.48",
+    "tag": "skstacks-v2.26.49",
+    "date": "2026-12-21",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.49",
     "highlights": [
-      "skfenceha: no docker provider by default, so the Traefik socket proxy drops CONTAINERS and EVENTS (security; the default changes)",
-      "skfence, skfenceha, sksso: named backend transports and a staged backend TLS verify switch (no change by default)",
-      "skfence, skfenceha: error-pages follow-ups (one-pass page fill, generic Server header, narrower debug proxy)",
-      "skfence, skfenceha: error pages no longer expose swarm inventory (security fix; the default changes)",
-      "skapp: private client networks are checked against the live Docker ranges",
-      "sk-estate up: hardening from the SE-06b review",
-      "Image bumps for application-level CVEs (Go, Node, Python, Java and .NET libraries)",
-      "skhub: make Nextcloud and cron memory limits configurable"
+      "Weekly dependency train: every open non-major Renovate update in one batch (no vault change needed)"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.49",
+      "date": "2026-12-21",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.49",
+      "highlights": [
+        "Weekly dependency train: every open non-major Renovate update in one batch (no vault change needed)"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.48",
       "date": "2026-12-20",
@@ -78,18 +79,22 @@
       "highlights": [
         "skpods: DB_TLS no longer stops Nextcloud from starting (`PGSSLCERTMODE=disable`)"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.43",
-      "date": "2026-12-07",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.43",
-      "highlights": [
-        "skflow, skbom, skai: Postgres 18 by default; the major guard reads pgvector tags and skai's layout"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
+    {
+      "sha": "d9a60e4b",
+      "date": "2026-12-21",
+      "message": "docs(changelog): skstacks-v2.26.49 heading; ci: drop the runner's Microsoft apt source (#742)",
+      "url": "https://github.com/smilinTux/skstacks/commit/d9a60e4b608e149a8273a147d1c7f70393c4dc16"
+    },
+    {
+      "sha": "8777f340",
+      "date": "2026-12-21",
+      "message": "chore(skpatch): patched images from run 50838619218 (#741)",
+      "url": "https://github.com/smilinTux/skstacks/commit/8777f34083413343ffe7573889c7029babed5fcd"
+    },
     {
       "sha": "93b9282f",
       "date": "2026-12-21",
@@ -125,18 +130,6 @@
       "date": "2026-12-20",
       "message": "renovate: open every pending update each week; sk-estate requests 2.34.2 (#705)",
       "url": "https://github.com/smilinTux/skstacks/commit/0263b29549c59390372b454b9c95ea7efacb562d"
-    },
-    {
-      "sha": "bfa5a91d",
-      "date": "2026-12-20",
-      "message": "skstream: restart a hung host-level Plex (autoheal timer) (#703)",
-      "url": "https://github.com/smilinTux/skstacks/commit/bfa5a91d064de4a935cb511709d7fefe8dd5db11"
-    },
-    {
-      "sha": "a65b473b",
-      "date": "2026-12-19",
-      "message": "chore(skpatch): patched images from run 50493162282 (#702)",
-      "url": "https://github.com/smilinTux/skstacks/commit/a65b473bb6f26988546631661a8d65df6e5179c0"
     }
   ]
 }
