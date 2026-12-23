@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "release": {
     "tag": "skstacks-v2.26.49",
     "date": "2026-12-21",
@@ -84,6 +84,18 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "ce967efd",
+      "date": "2026-12-22",
+      "message": "chore(skpatch): patched images from run 51092632288 (#743)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ce967efd0b537b79f57a6ad5156250c8271b78c9"
+    },
+    {
+      "sha": "14afe6bf",
+      "date": "2026-12-22",
+      "message": "feat(skpages): route the Authentik outpost paths to sksso so sign-out works (#744)",
+      "url": "https://github.com/smilinTux/skstacks/commit/14afe6bfc0a67447146bd75efbcfbeaf43c3641d"
+    },
+    {
       "sha": "d9a60e4b",
       "date": "2026-12-21",
       "message": "docs(changelog): skstacks-v2.26.49 heading; ci: drop the runner's Microsoft apt source (#742)",
@@ -118,18 +130,6 @@
       "date": "2026-12-20",
       "message": "feat(skfenceha): no docker provider by default (narrow socket proxy), staged backend TLS verify, error-pages lows (#704)",
       "url": "https://github.com/smilinTux/skstacks/commit/c14717e11e6fa1e3480196ab6e37fdd0efd05885"
-    },
-    {
-      "sha": "453d3dba",
-      "date": "2026-12-20",
-      "message": "chore(images): bump defaults with fixable app-level HIGH/CRITICAL CVEs (#732)",
-      "url": "https://github.com/smilinTux/skstacks/commit/453d3dba50eba7547f75a8f0c24849750937953b"
-    },
-    {
-      "sha": "0263b295",
-      "date": "2026-12-20",
-      "message": "renovate: open every pending update each week; sk-estate requests 2.34.2 (#705)",
-      "url": "https://github.com/smilinTux/skstacks/commit/0263b29549c59390372b454b9c95ea7efacb562d"
     }
   ]
 }
