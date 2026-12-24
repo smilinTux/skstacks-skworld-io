@@ -1,14 +1,26 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "release": {
-    "tag": "skstacks-v2.26.49",
-    "date": "2026-12-21",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.49",
+    "tag": "skstacks-v2.26.50",
+    "date": "2026-12-23",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.50",
     "highlights": [
-      "Weekly dependency train: every open non-major Renovate update in one batch (no vault change needed)"
+      "skpages: route the Authentik outpost paths to sksso (sign-out works)",
+      "skhub: trust only the edge for client addresses, bound Redis session locks",
+      "skpulse, skflow: optional container resolvers (`DNS`)"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.50",
+      "date": "2026-12-23",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.50",
+      "highlights": [
+        "skpages: route the Authentik outpost paths to sksso (sign-out works)",
+        "skhub: trust only the edge for client addresses, bound Redis session locks",
+        "skpulse, skflow: optional container resolvers (`DNS`)"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.49",
       "date": "2026-12-21",
@@ -71,65 +83,57 @@
         "skmem-pg: Postgres 18 image variant, with a dump and restore runbook",
         "skpatch: patched image refresh"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.44",
-      "date": "2026-12-07",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.44",
-      "highlights": [
-        "skpods: DB_TLS no longer stops Nextcloud from starting (`PGSSLCERTMODE=disable`)"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "5b992ef4",
+      "date": "2026-12-24",
+      "message": "feat(skpatch-hosts): upgrade mode for every apt system, plus a gap check (#753)",
+      "url": "https://github.com/smilinTux/skstacks/commit/5b992ef43685757848bfcbd1396823466113751d"
+    },
+    {
+      "sha": "6ceb9281",
+      "date": "2026-12-24",
+      "message": "feat(skflow): Postgres connection knobs and a connection budget check (#750)",
+      "url": "https://github.com/smilinTux/skstacks/commit/6ceb9281cf4b1f67e746df34020b0b82711eb99c"
+    },
+    {
+      "sha": "0ee00169",
+      "date": "2026-12-23",
+      "message": "fix(skhub): trust the hub's own overlay; notify_push self-test fails the play (#749)",
+      "url": "https://github.com/smilinTux/skstacks/commit/0ee001697f776a6a93d459bbb0fbf89afe5212a9"
+    },
+    {
+      "sha": "2c571b86",
+      "date": "2026-12-23",
+      "message": "chore(skpatch): patched images from run 51363822729 (#746)",
+      "url": "https://github.com/smilinTux/skstacks/commit/2c571b86a147628d74b335f548253cd7ea4a5e02"
+    },
+    {
+      "sha": "3abf31f1",
+      "date": "2026-12-23",
+      "message": "docs(changelog): skstacks-v2.26.50 heading (#748)",
+      "url": "https://github.com/smilinTux/skstacks/commit/3abf31f1e3cda5cb21f2e06451db813793b6619c"
+    },
+    {
+      "sha": "033daa37",
+      "date": "2026-12-23",
+      "message": "feat(skpulse,skflow): optional container resolvers (DNS) and worker stop grace (#747)",
+      "url": "https://github.com/smilinTux/skstacks/commit/033daa377d547cad59dbf2e5aa8647111cce3f2c"
+    },
+    {
+      "sha": "b369f031",
+      "date": "2026-12-23",
+      "message": "fix(skhub): trust only the edge for client addresses, bound Redis session locks (#745)",
+      "url": "https://github.com/smilinTux/skstacks/commit/b369f03150568131b4c5070944d0053a86a2fef4"
+    },
+    {
       "sha": "ce967efd",
       "date": "2026-12-22",
       "message": "chore(skpatch): patched images from run 51092632288 (#743)",
       "url": "https://github.com/smilinTux/skstacks/commit/ce967efd0b537b79f57a6ad5156250c8271b78c9"
-    },
-    {
-      "sha": "14afe6bf",
-      "date": "2026-12-22",
-      "message": "feat(skpages): route the Authentik outpost paths to sksso so sign-out works (#744)",
-      "url": "https://github.com/smilinTux/skstacks/commit/14afe6bfc0a67447146bd75efbcfbeaf43c3641d"
-    },
-    {
-      "sha": "d9a60e4b",
-      "date": "2026-12-21",
-      "message": "docs(changelog): skstacks-v2.26.49 heading; ci: drop the runner's Microsoft apt source (#742)",
-      "url": "https://github.com/smilinTux/skstacks/commit/d9a60e4b608e149a8273a147d1c7f70393c4dc16"
-    },
-    {
-      "sha": "8777f340",
-      "date": "2026-12-21",
-      "message": "chore(skpatch): patched images from run 50838619218 (#741)",
-      "url": "https://github.com/smilinTux/skstacks/commit/8777f34083413343ffe7573889c7029babed5fcd"
-    },
-    {
-      "sha": "93b9282f",
-      "date": "2026-12-21",
-      "message": "chore(deps): weekly train for v2.26.49, every open non-major Renovate update (#740)",
-      "url": "https://github.com/smilinTux/skstacks/commit/93b9282fc2384bf7e53d369f75817fef9e8e93be"
-    },
-    {
-      "sha": "e2dd84e2",
-      "date": "2026-12-20",
-      "message": "docs(changelog): skstacks-v2.26.48 heading (#734)",
-      "url": "https://github.com/smilinTux/skstacks/commit/e2dd84e2a7f808ddc15c2e74de0ed16688da9fd6"
-    },
-    {
-      "sha": "240e4798",
-      "date": "2026-12-20",
-      "message": "chore(skpatch): patched images from run 50609269496 (#733)",
-      "url": "https://github.com/smilinTux/skstacks/commit/240e4798dd22365a5886511a40681b4d39d576ab"
-    },
-    {
-      "sha": "c14717e1",
-      "date": "2026-12-20",
-      "message": "feat(skfenceha): no docker provider by default (narrow socket proxy), staged backend TLS verify, error-pages lows (#704)",
-      "url": "https://github.com/smilinTux/skstacks/commit/c14717e11e6fa1e3480196ab6e37fdd0efd05885"
     }
   ]
 }
