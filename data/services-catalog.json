@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "5b992ef4",
-    "release": "skstacks-v2.26.50"
+    "commit": "151cb35c",
+    "release": "skstacks-v2.26.51"
   },
   "categories": [
     {
@@ -398,7 +398,7 @@
       "tier": "optional",
       "category": "edge",
       "purpose": "Linux update/patch dashboard (SSH, holds a key per estate); host half of the skpatch program",
-      "upstream": "linux-update-dashboard `2026.11.6` (upstream, digest-pinned)",
+      "upstream": "linux-update-dashboard `2026.12.17` (upstream, digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skpatch-hosts",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skpatch-hosts"

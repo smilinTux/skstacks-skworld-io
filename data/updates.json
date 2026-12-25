@@ -1,16 +1,34 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "release": {
-    "tag": "skstacks-v2.26.50",
-    "date": "2026-12-23",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.50",
+    "tag": "skstacks-v2.26.51",
+    "date": "2026-12-24",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.51",
     "highlights": [
-      "skpages: route the Authentik outpost paths to sksso (sign-out works)",
-      "skhub: trust only the edge for client addresses, bound Redis session locks",
-      "skpulse, skflow: optional container resolvers (`DNS`)"
+      "skhub: notify_push endpoint set before the self-test",
+      "skflow: database credentials as Swarm secrets (opt-in)",
+      "skpatch-hosts: linux-update-dashboard 2026.12.17",
+      "A deploy no longer changes the owner of an existing data directory",
+      "skpatch-hosts: upgrade mode for every apt system, plus a check",
+      "skhub: keep the hub's own overlay trusted (notify_push self-test)",
+      "skflow: Postgres connection knobs and a connection budget check"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.51",
+      "date": "2026-12-24",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.51",
+      "highlights": [
+        "skhub: notify_push endpoint set before the self-test",
+        "skflow: database credentials as Swarm secrets (opt-in)",
+        "skpatch-hosts: linux-update-dashboard 2026.12.17",
+        "A deploy no longer changes the owner of an existing data directory",
+        "skpatch-hosts: upgrade mode for every apt system, plus a check",
+        "skhub: keep the hub's own overlay trusted (notify_push self-test)",
+        "skflow: Postgres connection knobs and a connection budget check"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.50",
       "date": "2026-12-23",
@@ -73,67 +91,57 @@
         "sk-estate, sksso: configurable SSO host label (`sso.label`, `sksso.SSO_LABEL`, default `sso`)",
         "skapp, skhostfw: edge-only reachability for apps (opt-in network isolation)"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.45",
-      "date": "2026-12-08",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.45",
-      "highlights": [
-        "skai: context compaction on by default, fetched pages capped",
-        "skmem-pg: Postgres 18 image variant, with a dump and restore runbook",
-        "skpatch: patched image refresh"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "151cb35c",
+      "date": "2026-12-25",
+      "message": "fix(sksec): CrowdSec healthcheck defaults survive a slow db after a reboot (#756)",
+      "url": "https://github.com/smilinTux/skstacks/commit/151cb35c28b25690df342c7324c08aac4361c1e2"
+    },
+    {
+      "sha": "7be0a5ed",
+      "date": "2026-12-24",
+      "message": "fix(skhub): notify_push endpoint order, stack-qualified URL, self-test opt-out (#758)",
+      "url": "https://github.com/smilinTux/skstacks/commit/7be0a5ed9dc172fe7dd855de748babb2461d51b1"
+    },
+    {
+      "sha": "630ff4bc",
+      "date": "2026-12-24",
+      "message": "chore(skpatch): patched images from run 51609988485 (#757)",
+      "url": "https://github.com/smilinTux/skstacks/commit/630ff4bcb892913ec6ef8aae48eb62a34e08b4e6"
+    },
+    {
+      "sha": "5691e596",
+      "date": "2026-12-24",
+      "message": "docs(changelog): skstacks-v2.26.51 heading (#755)",
+      "url": "https://github.com/smilinTux/skstacks/commit/5691e5968445cb0f0eaa04c40144301d31167674"
+    },
+    {
+      "sha": "96cf7fa2",
+      "date": "2026-12-24",
+      "message": "feat(skflow): database credentials as Swarm secrets (skflow.DB_SECRETS) (#752)",
+      "url": "https://github.com/smilinTux/skstacks/commit/96cf7fa2450c670e1bc5b8637dec85b253914d28"
+    },
+    {
+      "sha": "7437501a",
+      "date": "2026-12-24",
+      "message": "chore(skpatch-hosts): pin linux-update-dashboard 2026.12.17 (handshake-timeout crash fix) (#754)",
+      "url": "https://github.com/smilinTux/skstacks/commit/7437501ab2af29615b13c34e84ff97d47b32ebbe"
+    },
+    {
+      "sha": "c7c1a6e2",
+      "date": "2026-12-24",
+      "message": "fix(skhub,sksec,sksso,skbook,...): never change the owner of an existing data dir (#751)",
+      "url": "https://github.com/smilinTux/skstacks/commit/c7c1a6e2f523708cacc3d60c3e6348b5c1368f48"
+    },
+    {
       "sha": "5b992ef4",
       "date": "2026-12-24",
       "message": "feat(skpatch-hosts): upgrade mode for every apt system, plus a gap check (#753)",
       "url": "https://github.com/smilinTux/skstacks/commit/5b992ef43685757848bfcbd1396823466113751d"
-    },
-    {
-      "sha": "6ceb9281",
-      "date": "2026-12-24",
-      "message": "feat(skflow): Postgres connection knobs and a connection budget check (#750)",
-      "url": "https://github.com/smilinTux/skstacks/commit/6ceb9281cf4b1f67e746df34020b0b82711eb99c"
-    },
-    {
-      "sha": "0ee00169",
-      "date": "2026-12-23",
-      "message": "fix(skhub): trust the hub's own overlay; notify_push self-test fails the play (#749)",
-      "url": "https://github.com/smilinTux/skstacks/commit/0ee001697f776a6a93d459bbb0fbf89afe5212a9"
-    },
-    {
-      "sha": "2c571b86",
-      "date": "2026-12-23",
-      "message": "chore(skpatch): patched images from run 51363822729 (#746)",
-      "url": "https://github.com/smilinTux/skstacks/commit/2c571b86a147628d74b335f548253cd7ea4a5e02"
-    },
-    {
-      "sha": "3abf31f1",
-      "date": "2026-12-23",
-      "message": "docs(changelog): skstacks-v2.26.50 heading (#748)",
-      "url": "https://github.com/smilinTux/skstacks/commit/3abf31f1e3cda5cb21f2e06451db813793b6619c"
-    },
-    {
-      "sha": "033daa37",
-      "date": "2026-12-23",
-      "message": "feat(skpulse,skflow): optional container resolvers (DNS) and worker stop grace (#747)",
-      "url": "https://github.com/smilinTux/skstacks/commit/033daa377d547cad59dbf2e5aa8647111cce3f2c"
-    },
-    {
-      "sha": "b369f031",
-      "date": "2026-12-23",
-      "message": "fix(skhub): trust only the edge for client addresses, bound Redis session locks (#745)",
-      "url": "https://github.com/smilinTux/skstacks/commit/b369f03150568131b4c5070944d0053a86a2fef4"
-    },
-    {
-      "sha": "ce967efd",
-      "date": "2026-12-22",
-      "message": "chore(skpatch): patched images from run 51092632288 (#743)",
-      "url": "https://github.com/smilinTux/skstacks/commit/ce967efd0b537b79f57a6ad5156250c8271b78c9"
     }
   ]
 }
