@@ -96,6 +96,12 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "411fdd12",
+      "date": "2026-12-25",
+      "message": "chore(skpatch): patched images from run 51803719377 (#759)",
+      "url": "https://github.com/smilinTux/skstacks/commit/411fdd120e8e3572ffeaa28e8e2c0ceff85803e9"
+    },
+    {
       "sha": "151cb35c",
       "date": "2026-12-25",
       "message": "fix(sksec): CrowdSec healthcheck defaults survive a slow db after a reboot (#756)",
@@ -136,12 +142,6 @@
       "date": "2026-12-24",
       "message": "fix(skhub,sksec,sksso,skbook,...): never change the owner of an existing data dir (#751)",
       "url": "https://github.com/smilinTux/skstacks/commit/c7c1a6e2f523708cacc3d60c3e6348b5c1368f48"
-    },
-    {
-      "sha": "5b992ef4",
-      "date": "2026-12-24",
-      "message": "feat(skpatch-hosts): upgrade mode for every apt system, plus a gap check (#753)",
-      "url": "https://github.com/smilinTux/skstacks/commit/5b992ef43685757848bfcbd1396823466113751d"
     }
   ]
 }
