@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "411fdd12",
+    "commit": "b31b7653",
     "release": "skstacks-v2.26.51"
   },
   "categories": [
@@ -138,7 +138,7 @@
       "tier": "optional",
       "category": "collab",
       "purpose": "Vikunja task board (sqlite)",
-      "upstream": "Vikunja `2.8.0`",
+      "upstream": "Vikunja `2.9.1`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skboard",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skboard"
@@ -178,7 +178,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Dashy service dashboard, Traefik-API discovery",
-      "upstream": "Dashy `4.10.4`",
+      "upstream": "Dashy `4.10.10`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skdash",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skdash"
@@ -348,7 +348,7 @@
       "tier": "optional",
       "category": "identity",
       "purpose": "Netbird self-hosted WireGuard mesh VPN",
-      "upstream": "netbird `0.85.2` (mgmt/signal/relay), dashboard `v2.102.1`",
+      "upstream": "netbird `0.85.2` (mgmt/signal/relay), dashboard `v2.103.1`",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skmesh",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmesh"
@@ -358,7 +358,7 @@
       "tier": "optional",
       "category": "ops",
       "purpose": "Observability stack (metrics, logs, alerts, optional profiles)",
-      "upstream": "VictoriaMetrics `v1.157.0`, Grafana Alloy `v1.21.3`, Loki `3.7.11`, Grafana `13.3.2`, Alertmanager `v0.35.1` (all digest-pinned, `pins.yml`)",
+      "upstream": "VictoriaMetrics `v1.158.0`, Grafana Alloy `v1.21.3`, Loki `3.7.11`, Grafana `13.4.0`, Alertmanager `v0.35.1` (all digest-pinned, `pins.yml`)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skmon",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skmon"
@@ -782,7 +782,7 @@
       "layer": "cloud",
       "purpose": "Traefik v3 reverse proxy with ACME TLS, rate limiting, and socket proxy.",
       "provider": "Traefik v3 + Coraza WAF (Traefik WASM plugin; Keepalived for Swarm HA / kube-vip for K8s)",
-      "image": "traefik:v3.6",
+      "image": "traefik:v3.8",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v2/cloud/skfence"
     },
     {

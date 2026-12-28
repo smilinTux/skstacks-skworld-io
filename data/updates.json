@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "release": {
     "tag": "skstacks-v2.26.51",
     "date": "2026-12-24",
@@ -96,6 +96,12 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "b31b7653",
+      "date": "2026-12-28",
+      "message": "chore(deps): weekly train for v2.26.52, every open non-major Renovate update (#764)",
+      "url": "https://github.com/smilinTux/skstacks/commit/b31b7653b477f4dbd00cd0d978716f8bca07ab9f"
+    },
+    {
       "sha": "411fdd12",
       "date": "2026-12-25",
       "message": "chore(skpatch): patched images from run 51803719377 (#759)",
@@ -136,12 +142,6 @@
       "date": "2026-12-24",
       "message": "chore(skpatch-hosts): pin linux-update-dashboard 2026.12.17 (handshake-timeout crash fix) (#754)",
       "url": "https://github.com/smilinTux/skstacks/commit/7437501ab2af29615b13c34e84ff97d47b32ebbe"
-    },
-    {
-      "sha": "c7c1a6e2",
-      "date": "2026-12-24",
-      "message": "fix(skhub,sksec,sksso,skbook,...): never change the owner of an existing data dir (#751)",
-      "url": "https://github.com/smilinTux/skstacks/commit/c7c1a6e2f523708cacc3d60c3e6348b5c1368f48"
     }
   ]
 }
