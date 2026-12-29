@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "release": {
     "tag": "skstacks-v2.26.51",
     "date": "2026-12-24",
@@ -96,6 +96,24 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "9e075459",
+      "date": "2026-12-29",
+      "message": "docs(changelog): skstacks-v2.26.52 heading (#767)",
+      "url": "https://github.com/smilinTux/skstacks/commit/9e075459792033c668cbac30bad7ae6fa36f33d2"
+    },
+    {
+      "sha": "24bcd19a",
+      "date": "2026-12-29",
+      "message": "chore(skpatch): patched images from run 52353726808 (#766)",
+      "url": "https://github.com/smilinTux/skstacks/commit/24bcd19ad282045d7b3410551b5f72ce7a5bfb36"
+    },
+    {
+      "sha": "7fe1c383",
+      "date": "2026-12-29",
+      "message": "chore(deps): update grafana/grafana docker tag to v13.4.1 (v2/compute/skmon) (#641)",
+      "url": "https://github.com/smilinTux/skstacks/commit/7fe1c3836cd104fe79e57d52e54ba78e5bded9b9"
+    },
+    {
       "sha": "b31b7653",
       "date": "2026-12-28",
       "message": "chore(deps): weekly train for v2.26.52, every open non-major Renovate update (#764)",
@@ -124,24 +142,6 @@
       "date": "2026-12-24",
       "message": "chore(skpatch): patched images from run 51609988485 (#757)",
       "url": "https://github.com/smilinTux/skstacks/commit/630ff4bcb892913ec6ef8aae48eb62a34e08b4e6"
-    },
-    {
-      "sha": "5691e596",
-      "date": "2026-12-24",
-      "message": "docs(changelog): skstacks-v2.26.51 heading (#755)",
-      "url": "https://github.com/smilinTux/skstacks/commit/5691e5968445cb0f0eaa04c40144301d31167674"
-    },
-    {
-      "sha": "96cf7fa2",
-      "date": "2026-12-24",
-      "message": "feat(skflow): database credentials as Swarm secrets (skflow.DB_SECRETS) (#752)",
-      "url": "https://github.com/smilinTux/skstacks/commit/96cf7fa2450c670e1bc5b8637dec85b253914d28"
-    },
-    {
-      "sha": "7437501a",
-      "date": "2026-12-24",
-      "message": "chore(skpatch-hosts): pin linux-update-dashboard 2026.12.17 (handshake-timeout crash fix) (#754)",
-      "url": "https://github.com/smilinTux/skstacks/commit/7437501ab2af29615b13c34e84ff97d47b32ebbe"
     }
   ]
 }
