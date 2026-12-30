@@ -1,20 +1,24 @@
 {
   "generated": "2026-12-29",
   "release": {
-    "tag": "skstacks-v2.26.51",
-    "date": "2026-12-24",
-    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.51",
+    "tag": "skstacks-v2.26.52",
+    "date": "2026-12-29",
+    "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.52",
     "highlights": [
-      "skhub: notify_push endpoint set before the self-test",
-      "skflow: database credentials as Swarm secrets (opt-in)",
-      "skpatch-hosts: linux-update-dashboard 2026.12.17",
-      "A deploy no longer changes the owner of an existing data directory",
-      "skpatch-hosts: upgrade mode for every apt system, plus a check",
-      "skhub: keep the hub's own overlay trusted (notify_push self-test)",
-      "skflow: Postgres connection knobs and a connection budget check"
+      "sksec: CrowdSec healthcheck defaults no longer restart-loop on a slow db",
+      "Weekly dependency train: every open non-major Renovate update in one batch (security fixes; no vault change needed)"
     ]
   },
   "recent_releases": [
+    {
+      "tag": "skstacks-v2.26.52",
+      "date": "2026-12-29",
+      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.52",
+      "highlights": [
+        "sksec: CrowdSec healthcheck defaults no longer restart-loop on a slow db",
+        "Weekly dependency train: every open non-major Renovate update in one batch (security fixes; no vault change needed)"
+      ]
+    },
     {
       "tag": "skstacks-v2.26.51",
       "date": "2026-12-24",
@@ -76,25 +80,22 @@
         "skbackup: restic engine mounts a parent dataset that went from container to file-holding",
         "sksso: Redis and the base URL follow the Authentik release"
       ]
-    },
-    {
-      "tag": "skstacks-v2.26.46",
-      "date": "2026-12-10",
-      "url": "https://github.com/smilinTux/skstacks/tree/skstacks-v2.26.46",
-      "highlights": [
-        "Patched images refreshed (#654)",
-        "skfence, skfenceha: rebuild the error-pages image when its source changes",
-        "sksso: secrets as Swarm secrets (opt-in), and a way to retire the bootstrap token",
-        "sk-estate: a failed framework fetch fails loudly and leaves estate.yml unchanged",
-        "starter estate: hardware requirements, measured",
-        "skfence, skfenceha, skport: least-privilege Docker API proxies",
-        "sk-estate, sksso: configurable SSO host label (`sso.label`, `sksso.SSO_LABEL`, default `sso`)",
-        "skapp, skhostfw: edge-only reachability for apps (opt-in network isolation)"
-      ]
     }
   ],
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
+    {
+      "sha": "0259940d",
+      "date": "2026-12-29",
+      "message": "chore(skpatch): patched images from run 52557511180 (#768)",
+      "url": "https://github.com/smilinTux/skstacks/commit/0259940d9c436cdc6e83529eed459ec619f2c234"
+    },
+    {
+      "sha": "836105bf",
+      "date": "2026-12-29",
+      "message": "ci(framework-tests): no push run on renovate branches, the PR run covers them (#765)",
+      "url": "https://github.com/smilinTux/skstacks/commit/836105bf268b8efaaa62d870257204519f0b8756"
+    },
     {
       "sha": "9e075459",
       "date": "2026-12-29",
@@ -130,18 +131,6 @@
       "date": "2026-12-25",
       "message": "fix(sksec): CrowdSec healthcheck defaults survive a slow db after a reboot (#756)",
       "url": "https://github.com/smilinTux/skstacks/commit/151cb35c28b25690df342c7324c08aac4361c1e2"
-    },
-    {
-      "sha": "7be0a5ed",
-      "date": "2026-12-24",
-      "message": "fix(skhub): notify_push endpoint order, stack-qualified URL, self-test opt-out (#758)",
-      "url": "https://github.com/smilinTux/skstacks/commit/7be0a5ed9dc172fe7dd855de748babb2461d51b1"
-    },
-    {
-      "sha": "630ff4bc",
-      "date": "2026-12-24",
-      "message": "chore(skpatch): patched images from run 51609988485 (#757)",
-      "url": "https://github.com/smilinTux/skstacks/commit/630ff4bcb892913ec6ef8aae48eb62a34e08b4e6"
     }
   ]
 }
