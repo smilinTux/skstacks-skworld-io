@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "release": {
     "tag": "skstacks-v2.26.52",
     "date": "2026-12-29",
@@ -85,6 +85,18 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "ac80fce2",
+      "date": "2026-12-30",
+      "message": "chore(skpatch): patched images from run 52780635616 (#770)",
+      "url": "https://github.com/smilinTux/skstacks/commit/ac80fce250c1f846594ce37a93840725a279eba6"
+    },
+    {
+      "sha": "20a93072",
+      "date": "2026-12-30",
+      "message": "fix(skpatch-hosts): serial update schedules again, one manager's Docker upgrade at a time (#769)",
+      "url": "https://github.com/smilinTux/skstacks/commit/20a930722c7708165b325ddf0939f70f27728d70"
+    },
+    {
       "sha": "0259940d",
       "date": "2026-12-29",
       "message": "chore(skpatch): patched images from run 52557511180 (#768)",
@@ -119,18 +131,6 @@
       "date": "2026-12-28",
       "message": "chore(deps): weekly train for v2.26.52, every open non-major Renovate update (#764)",
       "url": "https://github.com/smilinTux/skstacks/commit/b31b7653b477f4dbd00cd0d978716f8bca07ab9f"
-    },
-    {
-      "sha": "411fdd12",
-      "date": "2026-12-25",
-      "message": "chore(skpatch): patched images from run 51803719377 (#759)",
-      "url": "https://github.com/smilinTux/skstacks/commit/411fdd120e8e3572ffeaa28e8e2c0ceff85803e9"
-    },
-    {
-      "sha": "151cb35c",
-      "date": "2026-12-25",
-      "message": "fix(sksec): CrowdSec healthcheck defaults survive a slow db after a reboot (#756)",
-      "url": "https://github.com/smilinTux/skstacks/commit/151cb35c28b25690df342c7324c08aac4361c1e2"
     }
   ]
 }
