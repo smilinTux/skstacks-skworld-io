@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "source": {
     "repo": "https://github.com/smilinTux/skstacks",
-    "commit": "ac80fce2",
+    "commit": "f9be2efe",
     "release": "skstacks-v2.26.52"
   },
   "categories": [
@@ -298,7 +298,7 @@
       "tier": "optional",
       "category": "media",
       "purpose": "HomeCenter home/property/vehicle/health manager",
-      "upstream": "HomeCenter `3.3.0` app (upstream, digest-pinned)",
+      "upstream": "HomeCenter `3.4.1` app (upstream, digest-pinned)",
       "in_catalog_doc": true,
       "path": "v1/ansible/optional/skhome",
       "url": "https://github.com/smilinTux/skstacks/tree/main/v1/ansible/optional/skhome"

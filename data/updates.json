@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "release": {
     "tag": "skstacks-v2.26.52",
     "date": "2026-12-29",
@@ -85,6 +85,24 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "f9be2efe",
+      "date": "2027-01-01",
+      "message": "docs(skbackup): point to the fleet backup server (#773)",
+      "url": "https://github.com/smilinTux/skstacks/commit/f9be2efe198828b758ba95564a63fc10676aad4e"
+    },
+    {
+      "sha": "316a84ea",
+      "date": "2026-12-31",
+      "message": "feat(skhome): HomeCenter 3.4.1 and an optional OIDC sign-in image (#772)",
+      "url": "https://github.com/smilinTux/skstacks/commit/316a84ea708246792d33c71465ffaee298ac3c11"
+    },
+    {
+      "sha": "9a081f5f",
+      "date": "2026-12-31",
+      "message": "chore(skpatch): patched images from run 52991954572 (#771)",
+      "url": "https://github.com/smilinTux/skstacks/commit/9a081f5f9413c1adbc2dd5f2cc2114c05a98cea5"
+    },
+    {
       "sha": "ac80fce2",
       "date": "2026-12-30",
       "message": "chore(skpatch): patched images from run 52780635616 (#770)",
@@ -113,24 +131,6 @@
       "date": "2026-12-29",
       "message": "docs(changelog): skstacks-v2.26.52 heading (#767)",
       "url": "https://github.com/smilinTux/skstacks/commit/9e075459792033c668cbac30bad7ae6fa36f33d2"
-    },
-    {
-      "sha": "24bcd19a",
-      "date": "2026-12-29",
-      "message": "chore(skpatch): patched images from run 52353726808 (#766)",
-      "url": "https://github.com/smilinTux/skstacks/commit/24bcd19ad282045d7b3410551b5f72ce7a5bfb36"
-    },
-    {
-      "sha": "7fe1c383",
-      "date": "2026-12-29",
-      "message": "chore(deps): update grafana/grafana docker tag to v13.4.1 (v2/compute/skmon) (#641)",
-      "url": "https://github.com/smilinTux/skstacks/commit/7fe1c3836cd104fe79e57d52e54ba78e5bded9b9"
-    },
-    {
-      "sha": "b31b7653",
-      "date": "2026-12-28",
-      "message": "chore(deps): weekly train for v2.26.52, every open non-major Renovate update (#764)",
-      "url": "https://github.com/smilinTux/skstacks/commit/b31b7653b477f4dbd00cd0d978716f8bca07ab9f"
     }
   ]
 }
