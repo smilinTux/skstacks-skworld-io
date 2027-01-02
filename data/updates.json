@@ -85,6 +85,12 @@
   "changelog_url": "https://github.com/smilinTux/skstacks/blob/main/CHANGELOG.md",
   "commits": [
     {
+      "sha": "7c4c9ff0",
+      "date": "2027-01-01",
+      "message": "chore(skpatch): patched images from run 53162283896 (#774)",
+      "url": "https://github.com/smilinTux/skstacks/commit/7c4c9ff00380f0faccb5d2050693fe84cef39a54"
+    },
+    {
       "sha": "f9be2efe",
       "date": "2027-01-01",
       "message": "docs(skbackup): point to the fleet backup server (#773)",
@@ -125,12 +131,6 @@
       "date": "2026-12-29",
       "message": "ci(framework-tests): no push run on renovate branches, the PR run covers them (#765)",
       "url": "https://github.com/smilinTux/skstacks/commit/836105bf268b8efaaa62d870257204519f0b8756"
-    },
-    {
-      "sha": "9e075459",
-      "date": "2026-12-29",
-      "message": "docs(changelog): skstacks-v2.26.52 heading (#767)",
-      "url": "https://github.com/smilinTux/skstacks/commit/9e075459792033c668cbac30bad7ae6fa36f33d2"
     }
   ]
 }
